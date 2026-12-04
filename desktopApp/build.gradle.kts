@@ -667,13 +667,10 @@ compose.desktop {
         }
 
         nativeDistributions {
+            // GripS ships the desktop app for Windows only.
             targetFormats(
-                TargetFormat.Dmg,
-                TargetFormat.Pkg,
                 TargetFormat.Exe,
                 TargetFormat.Msi,
-                TargetFormat.Deb,
-                TargetFormat.Rpm,
             )
             packageName = "GripS"
             packageVersion = nativePackageVersion
@@ -710,31 +707,6 @@ compose.desktop {
                 "jdk.unsupported",
                 "jdk.zipfs",
             )
-
-            macOS {
-                iconFile.set(project.file("packaging/icons/AppIcon.icns"))
-                bundleID = "com.daechil.grips"
-                appCategory = "public.app-category.music"
-                dockName = "GripS"
-                infoPlist {
-                    extraKeysRawXml = """
-                        <key>NSRequiresAquaSystemAppearance</key>
-                        <false/>
-                        <key>NSMicrophoneUsageDescription</key>
-                        <string>GripS listens through the microphone when you search by voice or recognize a song.</string>
-                        <key>NSSpeechRecognitionUsageDescription</key>
-                        <string>GripS turns what you say into a search for songs, artists, albums and playlists.</string>
-                    """.trimIndent()
-                }
-            }
-
-            linux {
-                iconFile.set(project.file("packaging/icons/AppIcon.png"))
-                menuGroup = "Audio"
-                appCategory = "AudioVideo;Audio;Player"
-                debMaintainer = "daechil@users.noreply.github.com"
-                rpmLicenseType = "GPL-3.0"
-            }
 
             windows {
                 iconFile.set(project.file("packaging/icons/AppIcon.ico"))

@@ -1,26 +1,14 @@
 # GripS Desktop
 
 GripS has a Kotlin Multiplatform shared module and a Compose Multiplatform
-desktop application for macOS, Linux, and Windows. Desktop uses the JVM target, which is
-the supported Compose Multiplatform desktop model.
+desktop application. Desktop uses the JVM target, which is the supported Compose
+Multiplatform desktop model.
+
+GripS ships the desktop app for **Windows only**. The code still runs from source
+on macOS and Linux for development (`./gradlew :desktopApp:run`), but no macOS or
+Linux packages are built or released.
 
 The desktop target uses Java 21.
-
-On macOS (Apple Silicon or Intel), run it with a Java 21 JDK available in your environment:
-
-```bash
-./gradlew :desktopApp:run
-```
-
-On Linux, run it with the JDK and native libraries available in the shell:
-
-On NixOS:
-```bash
-nix-shell -p jdk21 libglvnd glib gtk3 pango atk cairo cmake gdk-pixbuf libXtst libXxf86vm alsa-lib ffmpeg_6 --run '\
-  export LD_LIBRARY_PATH="$(nix eval --raw nixpkgs#libglvnd.outPath)/lib:$(nix eval --raw nixpkgs#glib.out)/lib:$(nix eval --raw nixpkgs#gtk3.outPath)/lib:$(nix eval --raw nixpkgs#pango.out)/lib:$(nix eval --raw nixpkgs#atk.outPath)/lib:$(nix eval --raw nixpkgs#cairo.outPath)/lib:$(nix eval --raw nixpkgs#gdk-pixbuf.outPath)/lib:$(nix eval --raw nixpkgs#libXtst.outPath)/lib:$(nix eval --raw nixpkgs#libXxf86vm.outPath)/lib:$(nix eval --raw nixpkgs#alsa-lib.outPath)/lib:$(nix eval --raw nixpkgs#ffmpeg_6.lib)/lib:$HOME/.openjfx/cache/21.0.6+3/amd64:/run/opengl-driver/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"; \
-  bash ./gradlew :desktopApp:run
-'
-```
 
 On Windows, use a Java 21 shell or install and select a Java 21 JDK before
 running `gradlew.bat :desktopApp:run`.
@@ -33,33 +21,9 @@ Nothing else has to be installed first — no JDK, no codec pack.
 
 | Platform | Download | Notes |
 |---|---|---|
-| macOS | `GripS-<version>-macos-arm64.dmg` | For Apple Silicon Macs (M1/M2/M3/M4/later). Drag to Applications. |
-| macOS | `GripS-<version>-macos-x64.dmg` | For Intel Macs. Drag to Applications. |
-| macOS | `GripS-<version>-macos-*.pkg` | Standard macOS installer package for automated or managed installations. |
-| Linux | `GripS-<version>-linux-x86_64.AppImage` | `chmod +x` it and run. No install, works on any distribution. |
-| Linux | `GripS-<version>-linux-amd64.deb` | `sudo apt install ./GripS-*.deb` on Debian, Ubuntu and derivatives. |
-| Linux | `GripS-<version>-linux-x86_64.rpm` | `sudo dnf install ./GripS-*.rpm` on Fedora, RHEL and openSUSE. |
 | Windows | `GripS-<version>-windows-x64-setup.exe` | The ordinary installer. Installs for the current user, so it never asks for an administrator. |
 | Windows | `GripS-<version>-windows-x64.msi` | The same thing for anyone who deploys by MSI. |
 | Windows | `GripS-<version>-windows-x64-portable.zip` | Unzip anywhere and run `GripS.exe`. Writes nothing outside the folder. |
-
-**macOS Gatekeeper.** Unsigned binaries built locally or downloaded outside the Mac App Store
-may trigger a macOS security prompt ("GripS is damaged and can't be opened" or "unidentified developer").
-To clear the quarantine flag, run:
-
-```bash
-xattr -cr /Applications/GripS.app
-```
-
-The Linux packages are built on Ubuntu 22.04 against its glibc, so they install
-on that release and anything newer.
-
-**Linux system libraries.** The packages carry their own Java runtime and codecs
-but not the desktop's own graphics stack, and jpackage cannot derive that list —
-so the deb and rpm declare only `xdg-utils`. Any machine running a desktop
-session already has what is needed (GTK 3, X11 or XWayland, GL, ALSA); a minimal
-or headless install does not, and will fail at startup rather than at install
-time.
 
 **Windows and the Visual C++ runtime.** The Automix analyser is linked against a
 static C runtime, so on almost every machine there is nothing to install. If
@@ -70,37 +34,9 @@ itself, because Windows expects it to be a system component.
 
 ## Building the packages yourself
 
-jpackage builds a package by driving the target platform's own tooling, so each
-one has to be built on the platform it is for. This is what CI does; see
+jpackage builds the Windows installers with Windows' own tooling, so they are
+built on Windows. This is what CI does; see
 [`.github/workflows/release.yml`](.github/workflows/release.yml).
-
-On macOS:
-
-```bash
-# Builds the disk image (.dmg) installer
-./gradlew :desktopApp:packageDmg
-
-# Builds the .pkg installer
-./gradlew :desktopApp:packagePkg
-
-# Standalone GripS.app bundle
-./gradlew :desktopApp:createDistributable
-# Output is at: desktopApp/build/compose/binaries/main/app/GripS.app
-```
-
-On Linux — `rpm`, `fakeroot` and `binutils` must be installed for the packages,
-and `file` for the AppImage:
-
-```bash
-bash ./gradlew :desktopApp:packageDeb
-bash ./gradlew :desktopApp:packageRpm
-
-# The AppImage is wrapped around the app image jpackage produces.
-bash ./gradlew :desktopApp:createDistributable
-desktopApp/packaging/appimage.sh \
-  desktopApp/build/compose/binaries/main/app/GripS \
-  dist/GripS-linux-x86_64.AppImage
-```
 
 On Windows — [WiX Toolset 3](https://github.com/wixtoolset/wix3/releases) must
 be on `PATH`, which is what jpackage builds both the `.exe` and the `.msi` with:
