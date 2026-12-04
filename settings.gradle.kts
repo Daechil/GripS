@@ -15,6 +15,8 @@ dependencyResolutionManagement {
     }
 }
 
+// Internal build name only (the app is called GripS). Compose resources derive the desktop
+// app's generated package from it (laya.desktopapp.generated.resources), so it stays "Laya".
 rootProject.name = "Laya"
 include(":shared")
 include(":sharedUi")
@@ -37,7 +39,6 @@ val androidSdk: String? = file("local.properties")
 
 if (androidSdk != null && file(androidSdk).isDirectory) {
     include(":app")
-    include(":tv")
     include(":wearos")
 } else {
     logger.lifecycle("No Android SDK found — building the desktop targets only.")

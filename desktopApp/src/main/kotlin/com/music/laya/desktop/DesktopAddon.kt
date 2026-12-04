@@ -289,7 +289,7 @@ internal class DesktopAddonClient(rawBaseUrl: String, userAgent: String = "") {
             }
             if (!manifest.isPlayable) {
                 val declared = manifest.resources.joinToString(", ")
-                throw DesktopAddonException("This addon declares $declared — Laya needs search")
+                throw DesktopAddonException("This addon declares $declared — GripS needs search")
             }
             manifest
         }.recoverCatching { failure ->
@@ -419,7 +419,7 @@ internal class DesktopAddonClient(rawBaseUrl: String, userAgent: String = "") {
                 code == 404 -> throw DesktopAddonNotFound()
                 code >= 500 -> throw DesktopAddonUnavailable("HTTP $code")
                 code != 429 -> throw DesktopAddonException("HTTP $code")
-                attempt >= MAX_RETRIES -> throw DesktopAddonUnavailable("This addon is rate limiting Laya")
+                attempt >= MAX_RETRIES -> throw DesktopAddonUnavailable("This addon is rate limiting GripS")
                 else -> retryAfterMs(response.headers["Retry-After"], attempt)
             }
             quietUntilMs = System.currentTimeMillis() + wait
@@ -723,7 +723,7 @@ internal object DesktopAddonSource {
         // Never sent a `?drm=`, so an encrypted answer is an addon ignoring the protocol.
         if (answer.isEncrypted) {
             DesktopTrackLog.log(
-                "${config.displayName}: that rendition came back encrypted, which Laya never asked for",
+                "${config.displayName}: that rendition came back encrypted, which GripS never asked for",
             )
             return null
         }
@@ -832,7 +832,7 @@ internal object DesktopSourceFormats {
             parsed.protocol.name.lowercase() !in setOf("http", "https")
         ) {
             return@withContext Result.success(
-                DesktopDetectedFormat.Unsupported(DesktopStrings["d_addon_err_bad_address", "That is not a web address Laya can open"]),
+                DesktopDetectedFormat.Unsupported(DesktopStrings["d_addon_err_bad_address", "That is not a web address GripS can open"]),
             )
         }
         val base = DesktopAddonClient.normalizeBase(url)
@@ -872,7 +872,7 @@ internal object DesktopSourceFormats {
             ?: return DesktopDetectedFormat.Unsupported(DesktopStrings["d_addon_err_not_json", "That address did not return JSON"])
         val obj = root as? JsonObject
             ?: return DesktopDetectedFormat.Unsupported(
-                DesktopStrings["d_addon_err_json_list", "That JSON is a list, and every format Laya reads is an object"],
+                DesktopStrings["d_addon_err_json_list", "That JSON is a list, and every format GripS reads is an object"],
             )
 
         // A module index first: its marker is unmistakable and belongs to no other format.
@@ -897,7 +897,7 @@ internal object DesktopSourceFormats {
                 manifest.id.isBlank() ->
                     DesktopDetectedFormat.Unsupported(DesktopStrings["d_addon_err_no_id", "That JSON has no addon id, so it is not a manifest"])
                 !manifest.isPlayable -> DesktopDetectedFormat.Unsupported(
-                    DesktopStrings.format("d_addon_err_needs_search", manifest.resources.joinToString(", "), fallback = "This addon declares %1\$s — Laya needs search"),
+                    DesktopStrings.format("d_addon_err_needs_search", manifest.resources.joinToString(", "), fallback = "This addon declares %1\$s — GripS needs search"),
                 )
                 else -> DesktopDetectedFormat.Addon(manifest, DesktopAddonClient.normalizeBase(url))
             }
@@ -906,7 +906,7 @@ internal object DesktopSourceFormats {
         val listKey = obj.entries.firstOrNull { it.value is JsonArray && (it.value as JsonArray).isNotEmpty() }?.key
         if (listKey != null) {
             return DesktopDetectedFormat.Unsupported(
-                DesktopStrings.format("d_addon_err_unknown_list", listKey, fallback = "That JSON lists “%1\$s”, which is not a format Laya reads"),
+                DesktopStrings.format("d_addon_err_unknown_list", listKey, fallback = "That JSON lists “%1\$s”, which is not a format GripS reads"),
             )
         }
         val keys = obj.keys.take(4).joinToString(", ").ifBlank { "nothing" }

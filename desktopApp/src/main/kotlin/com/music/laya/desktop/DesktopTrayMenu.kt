@@ -101,7 +101,7 @@ internal object DesktopTrayMenu {
             add(Entry(ID_NEXT, label = DesktopStrings["widget_next", "Next"], icon = "media-skip-forward", action = next))
             add(Entry(ID_PREVIOUS, label = DesktopStrings["widget_previous", "Previous"], icon = "media-skip-backward", action = previous))
             add(Entry(ID_SEPARATOR_MIDDLE, separator = true))
-            add(Entry(ID_OPEN_PLAYER, label = DesktopStrings["widget_open_laya", "Open Laya"], icon = "media-playback-start", action = openPlayer))
+            add(Entry(ID_OPEN_PLAYER, label = DesktopStrings["widget_open_laya", "Open GripS"], icon = "media-playback-start", action = openPlayer))
             val mini = DesktopMiniWindow.open.value
             add(
                 Entry(
@@ -117,7 +117,7 @@ internal object DesktopTrayMenu {
             )
             add(Entry(ID_SETTINGS, label = DesktopStrings["settings", "Settings"], icon = "preferences-system", action = openSettings))
             add(Entry(ID_SEPARATOR_BOTTOM, separator = true))
-            add(Entry(ID_QUIT, label = DesktopStrings["d_quit_laya", "Quit Laya"], icon = "application-exit", action = quit))
+            add(Entry(ID_QUIT, label = DesktopStrings["d_quit_laya", "Quit GripS"], icon = "application-exit", action = quit))
         }
     }
 

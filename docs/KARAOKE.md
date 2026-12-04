@@ -9,7 +9,6 @@ vocal model ships inside the app, so karaoke works the first time and offline.
 | Platform | Control |
 |---|---|
 | Android phone and tablet | Lyrics page › **mic** disc, next to Translate (portrait, landscape and the side panel) |
-| Android TV | Now Playing › **mic** button, shown while the lyrics are |
 | Desktop (macOS, Linux, Windows) | Player › song menu › **Sing along**, and the mic disc in the lyrics side panel |
 | Wear OS | Not offered. The watch has no lyrics page. |
 
@@ -27,7 +26,7 @@ that shows how much of the vocal is taken out, from 0% (vocal untouched) to
 while off switches karaoke on as well. The capsule stays for 2.5 s for another
 tap or drag, then shrinks back into the disc. The level glides, so dragging it
 mid-song doesn't zipper. Like the switch, it is not saved. The desktop song menu shows the level next to
-**Sing along**, and TV has the switch only. Every control flips the same switch
+**Sing along**. Every control flips the same switch
 (`shared/.../playback/Karaoke.kt`). The switch is **not saved**, so karaoke is
 off again after a restart.
 
@@ -51,7 +50,7 @@ per 5.9 s chunk on the Snapdragon 8 Elite. NNAPI and XNNPACK were no faster,
 and the LiteRT GPU delegate only took half the graph.
 
 The model ships in `app/src/main/assets/UVR_MDXNET_9482.onnx` (30 MB). The
-desktop build packs the same assets folder, and TV shares it. ONNX Runtime wants
+desktop build packs the same assets folder. ONNX Runtime wants
 a file, so the model is copied out of the APK or jar the first time karaoke
 runs (`KaraokeModel.kt`). That copy takes another 30 MB of app storage on
 Android. Bundling it adds about 28 MB to each APK, since the weights barely
@@ -100,7 +99,7 @@ neural vocal over 20 ms.
 
 ### Where it sits
 
-- **Android and Android TV**: one stage per ExoPlayer. It is the first stage of
+- **Android**: one stage per ExoPlayer. It is the first stage of
   the Float32 `DspChain` in `PrecisionAudioSink`, which hands it each block's
   position in the track.
 - **Desktop**: one stage per deck, on the decoder's own frames, before rate
@@ -122,7 +121,7 @@ neural vocal over 20 ms.
   follows along (it reads the audio and changes nothing), so the vocal is
   separated and lined up before the mic is tapped. Switching on is then a
   crossfade of under 0.1 s. Switching on from elsewhere (the desktop song
-  menu, TV), or without the lyrics open, takes about 3 s with the ring, the
+  menu), or without the lyrics open, takes about 3 s with the ring, the
   voice left whole meanwhile.
 
 - **No interruption.** Switching on passes audio through while the stage's

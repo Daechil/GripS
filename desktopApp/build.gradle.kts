@@ -22,7 +22,7 @@ val targetOs: String = (providers.gradleProperty("laya.target").orNull ?: when {
     hostIsWindows -> "windows"
     hostIsLinux -> "linux"
     hostIsMac -> "macos"
-    else -> error("Laya desktop supports Linux, Windows, and macOS only")
+    else -> error("GripS desktop supports Linux, Windows, and macOS only")
 }).lowercase()
 
 val hostArch = System.getProperty("os.arch").lowercase()
@@ -42,7 +42,7 @@ val nativeClassifier = when (targetOs) {
     "windows" -> "windows-x86_64"
     "linux" -> "linux-x86_64"
     "macos" -> if (isArm64) "macosx-arm64" else "macosx-x86_64"
-    else -> error("Laya desktop supports Linux, Windows, and macOS only")
+    else -> error("GripS desktop supports Linux, Windows, and macOS only")
 }
 private fun localProperty(name: String): String = rootProject.file("local.properties")
     .takeIf { it.isFile }
@@ -529,7 +529,7 @@ val windowsPortableAssemble by tasks.registering {
     group = "distribution"
     description = "Lays out a Windows-runnable folder: application jars, Windows natives, launcher."
     dependsOn(tasks.named("jar"))
-    val stage = windowsPortableDir.map { it.dir("Laya") }
+    val stage = windowsPortableDir.map { it.dir("GripS") }
     val appJar = tasks.named<Jar>("jar").flatMap { it.archiveFile }
     val runtime = configurations.named("runtimeClasspath")
     val version = appVersion
@@ -566,11 +566,11 @@ val windowsPortableAssemble by tasks.registering {
 
         // `lib\*` rather than a spelled-out classpath: the wildcard is what keeps this working when
         // a dependency is added, and the JVM is what expands it.
-        File(target, "Laya.bat").writeText(
+        File(target, "GripS.bat").writeText(
             buildString {
                 appendLine("@echo off")
                 appendLine("setlocal")
-                appendLine("rem Laya, portable. Needs a Java 21+ runtime on PATH or in JAVA_HOME.")
+                appendLine("rem GripS, portable. Needs a Java 21+ runtime on PATH or in JAVA_HOME.")
                 appendLine("set \"HERE=%~dp0\"")
                 appendLine("set \"RUNNER=java\"")
                 appendLine("if defined JAVA_HOME set \"RUNNER=%JAVA_HOME%\\bin\\java\"")
@@ -594,7 +594,7 @@ val windowsPortableAssemble by tasks.registering {
         }
         val problems = buildList {
             if (!holds("com/music/laya/desktop/MainKt.class")) {
-                add("the Laya desktop entry point is missing")
+                add("the GripS desktop entry point is missing")
             }
             if (!holds("androidx/compose/runtime/Composer.class")) {
                 add("the Compose runtime is missing")
@@ -630,7 +630,7 @@ val windowsPortable by tasks.registering(Zip::class) {
     description = "Zips the portable Windows folder for copying to a Windows machine."
     dependsOn(windowsPortableAssemble)
     from(windowsPortableDir)
-    archiveFileName.set("Laya-$appVersion-windows-portable.zip")
+    archiveFileName.set("GripS-$appVersion-windows-portable.zip")
     destinationDirectory.set(layout.buildDirectory.dir("distributions"))
     doLast { logger.lifecycle("windowsPortable: ${archiveFile.get().asFile.absolutePath}") }
 }
@@ -667,19 +667,16 @@ compose.desktop {
         }
 
         nativeDistributions {
+            // GripS ships the desktop app for Windows only.
             targetFormats(
-                TargetFormat.Dmg,
-                TargetFormat.Pkg,
                 TargetFormat.Exe,
                 TargetFormat.Msi,
-                TargetFormat.Deb,
-                TargetFormat.Rpm,
             )
-            packageName = "Laya"
+            packageName = "GripS"
             packageVersion = nativePackageVersion
-            description = if (targetOs == "windows") "Laya" else "Aesthetic YouTube Music client"
-            vendor = "Laya contributors"
-            copyright = "Copyright © 2026 BitChord and Laya contributors"
+            description = if (targetOs == "windows") "GripS" else "Aesthetic YouTube Music client"
+            vendor = "GripS contributors"
+            copyright = "Copyright © 2026 BitChord, Laya and GripS contributors"
 
             modules(
                 "java.base",
@@ -711,35 +708,10 @@ compose.desktop {
                 "jdk.zipfs",
             )
 
-            macOS {
-                iconFile.set(project.file("packaging/icons/AppIcon.icns"))
-                bundleID = "com.music.laya"
-                appCategory = "public.app-category.music"
-                dockName = "Laya"
-                infoPlist {
-                    extraKeysRawXml = """
-                        <key>NSRequiresAquaSystemAppearance</key>
-                        <false/>
-                        <key>NSMicrophoneUsageDescription</key>
-                        <string>Laya listens through the microphone when you search by voice or recognize a song.</string>
-                        <key>NSSpeechRecognitionUsageDescription</key>
-                        <string>Laya turns what you say into a search for songs, artists, albums and playlists.</string>
-                    """.trimIndent()
-                }
-            }
-
-            linux {
-                iconFile.set(project.file("packaging/icons/AppIcon.png"))
-                menuGroup = "Audio"
-                appCategory = "AudioVideo;Audio;Player"
-                debMaintainer = "impin2rex@gmail.com"
-                rpmLicenseType = "GPL-3.0"
-            }
-
             windows {
                 iconFile.set(project.file("packaging/icons/AppIcon.ico"))
-                upgradeUuid = "8cf8f381-55fe-4d99-9116-863b769e2de5"
-                menuGroup = "Laya"
+                upgradeUuid = "441ab7a5-1d3c-42a4-9c19-adfc3f1ad164"
+                menuGroup = "GripS"
                 shortcut = true
                 dirChooser = false
                 perUserInstall = true

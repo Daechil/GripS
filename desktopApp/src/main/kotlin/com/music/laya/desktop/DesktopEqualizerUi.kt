@@ -91,7 +91,7 @@ internal fun DesktopEqualizerDialog(onDismiss: () -> Unit) {
                     color = Color.White,
                 )
                 Text(
-                    DesktopStrings["equalizer_footer", "Shapes the sound inside Laya, before it reaches the system."],
+                    DesktopStrings["equalizer_footer", "Shapes the sound inside GripS, before it reaches the system."],
                     style = MaterialTheme.typography.bodySmall,
                     color = DesktopSecondary,
                 )

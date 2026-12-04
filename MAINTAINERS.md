@@ -1,18 +1,18 @@
 # Maintainers
 
-This document lists the maintainers responsible for Laya.
+This document lists the maintainers responsible for GripS, a modified version of [Laya](https://github.com/impin2rex/Laya).
 
 | Maintainer | GitHub | Responsibilities |
 |---|---|---|
-| Pintu Das | [@impin2rex](https://github.com/impin2rex) | Maintainer, release management, and PR reviews |
+| Daechil | [@Daechil](https://github.com/Daechil) | Maintainer, release management, and PR reviews |
 
 ## Responsibilities
 
 Maintainers oversee project direction, repository maintenance, review and merging of contributions, and release management.
 
-## Contributors
+## Upstream (Laya) contributors
 
-This list is automatically generated from GitHub repository contributor data.
+GripS builds on the work of Laya's maintainer, Pintu Das ([@impin2rex](https://github.com/impin2rex)), and its contributors. This list is automatically generated from GitHub repository contributor data.
 
 <!-- BEGIN CONTRIBUTORS -->
 - [@kushagrasinghx](https://github.com/kushagrasinghx)

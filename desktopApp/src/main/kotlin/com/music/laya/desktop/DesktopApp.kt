@@ -574,7 +574,7 @@ fun LayaDesktopApp() {
             title = { Text(DesktopStrings["d_update_available", "Update available"]) },
             text = {
                 UpdateNotes(
-                    "Laya ${update.version} is out — you have ${DesktopUpdateChecker.currentVersion}.",
+                    "GripS ${update.version} is out — you have ${DesktopUpdateChecker.currentVersion}.",
                     update.notes,
                 )
             },
@@ -3064,7 +3064,7 @@ fun LayaDesktopApp() {
             title = { Text(DesktopStrings["d_update_ready", "Update ready"]) },
             text = {
                 UpdateNotes(
-                    "Laya ${ready.version} is downloaded — you have ${DesktopUpdateChecker.currentVersion}. " +
+                    "GripS ${ready.version} is downloaded — you have ${DesktopUpdateChecker.currentVersion}. " +
                         "Restart to install it; it takes a few seconds.",
                     ready.notes,
                 )
@@ -5173,7 +5173,7 @@ private fun DesktopTopBar(
                 // The mark leads the player's own controls, now that the sidebar runs to the top.
                 Image(
                     painter = painterResource(Res.drawable.logo_mark),
-                    contentDescription = "Laya",
+                    contentDescription = "GripS",
                     modifier = Modifier.size(width = 14.dp, height = 18.dp),
                 )
                 Spacer(Modifier.width(14.dp))
@@ -6906,7 +6906,7 @@ private fun DesktopSettingsScreen(
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        DesktopStrings["lossless_verify_browser_hint", "Complete the Cloudflare check in your browser. Laya finishes by itself."],
+                        DesktopStrings["lossless_verify_browser_hint", "Complete the Cloudflare check in your browser. GripS finishes by itself."],
                         color = DesktopSecondary,
                         style = MaterialTheme.typography.bodySmall,
                     )
@@ -7470,7 +7470,7 @@ private fun DesktopSettingsScreen(
                         DesktopStrings["d_tray_icon", "Tray icon"],
                         DesktopStrings[
                             "d_show_laya_in_the_system_tray_with_playback_controls",
-                            "Show Laya in the system tray, with playback controls",
+                            "Show GripS in the system tray, with playback controls",
                         ],
                         trayIconEnabled,
                         onTrayIconChange,
@@ -7480,7 +7480,7 @@ private fun DesktopSettingsScreen(
                             DesktopStrings["d_keep_playing_when_closed", "Keep playing when closed"],
                             DesktopStrings[
                                 "d_closing_the_window_leaves_laya_in_the_tray_instead_o",
-                                "Closing the window leaves Laya in the tray instead of quitting",
+                                "Closing the window leaves GripS in the tray instead of quitting",
                             ],
                             closeToTray,
                             onCloseToTrayChange,
@@ -7787,13 +7787,18 @@ private fun DesktopSettingsFooter(onLicenses: () -> Unit) {
     )
     Text(
         text = buildAnnotatedString {
-            append("laya $version  ")
-            withLink(LinkAnnotation.Url("https://github.com/impin2rex/Laya", linkStyles)) {
+            append("GripS $version  ")
+            withLink(LinkAnnotation.Url("https://github.com/Daechil/GripS", linkStyles)) {
                 append("GitHub")
             }
             append("  ")
-            withLink(LinkAnnotation.Url("https://github.com/impin2rex", linkStyles)) {
+            withLink(LinkAnnotation.Url("https://github.com/Daechil", linkStyles)) {
                 append("Developer")
+            }
+            // GripS is a modified version of Laya (GPLv3); keep the credit to the original project.
+            append("  ")
+            withLink(LinkAnnotation.Url("https://github.com/impin2rex/Laya", linkStyles)) {
+                append("Based on Laya")
             }
             append("  ")
             withLink(LinkAnnotation.Clickable("licenses", linkStyles) { onLicenses() }) {
@@ -7819,7 +7824,7 @@ private fun DesktopLicensesPage(onDismiss: () -> Unit) {
             modifier = Modifier.padding(top = 20.dp, bottom = 4.dp),
         )
         Text(
-            DesktopStrings["d_laya_is_free_software_and_so_is_everything_it_is_bui", "Laya is free software, and so is everything it is built on."],
+            DesktopStrings["d_laya_is_free_software_and_so_is_everything_it_is_bui", "GripS is free software, and so is everything it is built on."],
             color = DesktopSecondary,
             style = MaterialTheme.typography.bodySmall,
         )
@@ -8031,7 +8036,7 @@ private fun DesktopSourceEditorDialog(
                 Text(
                     DesktopStrings[
                         "d_an_addon_server",
-                        "An addon server — Laya asks it over plain HTTP and runs no code from it. " +
+                        "An addon server — GripS asks it over plain HTTP and runs no code from it. " +
                             "A compatible module index also works and is stored as one.",
                     ],
                     color = DesktopSecondary,

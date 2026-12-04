@@ -38,7 +38,7 @@ object DesktopDownloadManager {
             }
             fun saved(file: Path) = track.copy(localUri = file.toUri().toString(), localPath = file.toString())
             val stream = DesktopMusicSources.resolve(track, quality, forDownload = true).getOrThrow()
-            val directory = Path.of(System.getProperty("user.home"), "Music", "Laya")
+            val directory = Path.of(System.getProperty("user.home"), "Music", "GripS")
             Files.createDirectories(directory)
             val safeName = buildString {
                 append(track.artist)

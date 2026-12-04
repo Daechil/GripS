@@ -35,7 +35,7 @@ internal object DesktopUpdateChecker {
     )
 
     private const val LATEST_RELEASE_URL =
-        "https://api.github.com/repos/impin2rex/Laya/releases/latest"
+        "https://api.github.com/repos/Daechil/GripS/releases/latest"
 
     val currentVersion: String = System.getProperty("laya.version") ?: "1.9.7"
 
@@ -77,8 +77,8 @@ internal object DesktopUpdateChecker {
     }.getOrNull()
 
     /**
-     * The release names its files `Laya-<version>-windows-x64-setup.exe` and
-     * `Laya-<version>-linux-x86_64.AppImage` (see .github/workflows/release.yml); match on the
+     * The release names its files `GripS-<version>-windows-x64-setup.exe` and
+     * `GripS-<version>-linux-x86_64.AppImage` (see .github/workflows/release.yml); match on the
      * platform part so a version change does not matter.
      */
     private fun installerUrl(release: JsonObject): String? {

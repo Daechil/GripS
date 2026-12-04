@@ -56,7 +56,7 @@ object DownloadStore {
     private const val TAG = "Laya"
 
     /** The subfolder of Music that everything lands in. */
-    const val FOLDER = "Laya"
+    const val FOLDER = "GripS"
 
     private val relativePath = "${Environment.DIRECTORY_MUSIC}/$FOLDER"
 

@@ -192,7 +192,7 @@ internal fun ffmpegCommand(
 
 /** ~/[base]/Laya, made if missing. */
 private fun shareFolder(base: String): File =
-    File(File(System.getProperty("user.home"), base), "Laya").apply { mkdirs() }
+    File(File(System.getProperty("user.home"), base), "GripS").apply { mkdirs() }
 
 private fun safe(name: String): String = name.replace(Regex("[\\\\/:*?\"<>|]"), "_").take(120)
 

@@ -252,7 +252,7 @@ class LayaApplication : Application(), SingletonImageLoader.Factory {
                     chain.request().newBuilder()
                         .header(
                             "User-Agent",
-                            "Laya/${BuildConfig.VERSION_NAME} (Android; +https://github.com/impin2rex/Laya)",
+                            "GripS/${BuildConfig.VERSION_NAME} (Android; +https://github.com/Daechil/GripS)",
                         )
                         .build(),
                 )
