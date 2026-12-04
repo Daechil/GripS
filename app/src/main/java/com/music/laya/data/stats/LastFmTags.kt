@@ -32,7 +32,7 @@ private suspend fun fetchLastFmTags(name: String): String? = withContext(Dispatc
         "&artist=${Uri.encode(name)}" +
         "&api_key=${Uri.encode(BuildConfig.LASTFM_API_KEY)}" +
         "&autocorrect=1&format=json"
-    val request = Request.Builder().url(url).header("User-Agent", "Laya/${BuildConfig.VERSION_NAME}").build()
+    val request = Request.Builder().url(url).header("User-Agent", "GripS/${BuildConfig.VERSION_NAME}").build()
     Http.client.newCall(request).execute().use { response ->
         if (!response.isSuccessful) null else response.body.string()
     }

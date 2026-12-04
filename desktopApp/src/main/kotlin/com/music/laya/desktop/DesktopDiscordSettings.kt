@@ -92,7 +92,7 @@ internal object DesktopDiscordSettings {
     fun activityVerb(id: String) = activities.firstOrNull { it.id == id }?.detail ?: "Listening to"
 
     const val DEFAULT_BUTTON_1 = "Listen on YouTube Music"
-    const val DEFAULT_BUTTON_2 = "Visit Laya"
+    const val DEFAULT_BUTTON_2 = "Visit GripS"
     const val APP_NAME = "Laya"
 
     private const val KEY_USE_DETAILS = "discord_use_details"

@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">מצאו מוזיקה בבית ובגלה. כל מה ששמרתם נמצא בספרייה.</string>
     <string name="tv_all_set_title">הכול מוכן</string>
     <string name="tv_allow_access">אישור גישה</string>
-    <string name="tv_allow_access_message">Laya זקוקה להרשאה לקרוא מוזיקה בטלוויזיה זו ובכונני USB מחוברים.</string>
+    <string name="tv_allow_access_message">GripS זקוקה להרשאה לקרוא מוזיקה בטלוויזיה זו ובכונני USB מחוברים.</string>
     <string name="tv_allow_access_title">אישור גישה למוזיקה</string>
     <string name="tv_already_in">כבר קיים ב-“%1$s”</string>
     <string name="tv_app_lock">נעילת אפליקציה (PIN בן 4 ספרות)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">כשהשיר יסתיים יושמעו שירים דומים.</string>
     <string name="tv_best_part_button">לחצן החלק הטוב ביותר</string>
     <string name="tv_blurb_account">הספרייה, הפלייליסטים וההמלצות שלכם מגיעים מחשבון זה.</string>
-    <string name="tv_blurb_appearance">הרקע שמאחורי הדפים של Laya.</string>
+    <string name="tv_blurb_appearance">הרקע שמאחורי הדפים של GripS.</string>
     <string name="tv_blurb_artist_signatures">מציג חתימה בכתב יד בדף האמן כשאין ב-Apple Music לוגו כותרת.</string>
     <string name="tv_blurb_automix">משלב שיר אחד בבא אחריו בהתאמה לקצב.</string>
     <string name="tv_blurb_autoplay">כשהתור מסתיים, ממשיך להשמיע מוזיקה דומה למה שהאזנתם לו.</string>
     <string name="tv_blurb_best_part">לחצן בנגן שדולג לחלק בשיר שהכי הרבה אנשים מנגנים שוב.</string>
     <string name="tv_blurb_crossfade">כל שיר דוהה בעוד הבא מתעצם. בחרו כדי לשנות את האורך.</string>
-    <string name="tv_blurb_default">העדפות ניגון, צליל ותצוגה של Laya בטלוויזיה זו.</string>
+    <string name="tv_blurb_default">העדפות ניגון, צליל ותצוגה של GripS בטלוויזיה זו.</string>
     <string name="tv_blurb_equalizer">עצבו את הצליל עם הגדרות קבועות או שבעה פסים משלכם.</string>
     <string name="tv_blurb_interface_size">מגדיל או מקטין את הכול. בחרו כדי לעבור בין הגדלים.</string>
     <string name="tv_blurb_lyrics_sources">בחרו אילו מאגרי מילים לבדוק ובאיזה סדר.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">מציג את הקודק, קצב הסיביות וקצב הדגימה של מה שמתנגן.</string>
     <string name="tv_blurb_synced_lyrics">מילים שעוקבות אחרי השיר, שורה אחר שורה.</string>
     <string name="tv_blurb_system_font">מציג טקסט בגופן של הטלוויזיה במקום SF Pro.</string>
-    <string name="tv_blurb_update">הורידו והתקינו את הגרסה החדשה של Laya לטלוויזיה.</string>
+    <string name="tv_blurb_update">הורידו והתקינו את הגרסה החדשה של GripS לטלוויזיה.</string>
     <string name="tv_blurb_usb_dac">שולח אודיו ישירות ל-USB DAC מחובר, ללא שינוי, כשיש כזה.</string>
     <string name="tv_bring_library">הביאו את הספרייה, הפלייליסטים וההמלצות שלכם. אפשר לעשות זאת גם מאוחר יותר בהגדרות.</string>
     <string name="tv_browse_music">עיון במוזיקה</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">גודל הממשק</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">ההוצאה האחרונה</string>
-    <string name="tv_laya_will_use">Laya תשתמש בספרייה ובהמלצות של %1$s.</string>
+    <string name="tv_laya_will_use">GripS תשתמש בספרייה ובהמלצות של %1$s.</string>
     <string name="tv_liked_songs">שירים שאהבתי</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">אהבתי</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">רוחב</string>
     <string name="tv_romanize_lyrics">תעתיק מילים לאותיות לטיניות</string>
     <string name="tv_scan_or_open">סרקו את הקוד, או פתחו את %1$s.</string>
-    <string name="tv_scrobbling_message">חברו אותם באפליקציית Laya בטלפון; הטלוויזיה משתמשת באותם חשבונות.</string>
+    <string name="tv_scrobbling_message">חברו אותם באפליקציית GripS בטלפון; הטלוויזיה משתמשת באותם חשבונות.</string>
     <string name="tv_search_laya_message">מצאו שירים, אלבומים, אמנים ופלייליסטים.</string>
-    <string name="tv_search_laya_title">חיפוש ב-Laya</string>
+    <string name="tv_search_laya_title">חיפוש ב-GripS</string>
     <string name="tv_search_placeholder">אמנים, שירים, אלבומים ועוד</string>
     <string name="tv_seconds_short">%1$d שנ׳</string>
     <string name="tv_select_row_hint">בחרו שורה כדי להפעיל או לכבות אותה.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">אפליקציית טלוויזיה</string>
     <string name="tv_unlove">ביטול אהבתי</string>
     <string name="tv_up_next">הבא בתור</string>
-    <string name="tv_update_available_title">Laya %1$s זמינה</string>
+    <string name="tv_update_available_title">GripS %1$s זמינה</string>
     <string name="tv_update_available_value">%1$s זמינה</string>
     <string name="tv_update_downloaded">ההורדה הושלמה. בחרו התקנה עכשיו כדי לעדכן.</string>
     <string name="tv_update_scan">סרקו את הקוד בטלפון כדי לקבל את העדכון מ-GitHub.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">איכות וידאו</string>
     <string name="tv_video_quality_title">איכות וידאו</string>
     <string name="tv_welcome_message">המוזיקה שלכם, בנויה למסך הגדול.</string>
-    <string name="tv_welcome_title">ברוכים הבאים ל-Laya</string>
+    <string name="tv_welcome_title">ברוכים הבאים ל-GripS</string>
     <string name="tv_whos_watching">מי צופה?</string>
     <string name="tv_your_account">החשבון שלכם</string>
     <string name="tv_your_mixes">המיקסים שלכם</string>

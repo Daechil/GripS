@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Laya</string>
+    <string name="app_name">GripS</string>
     <string name="playback_channel_name">Đang phát</string>
     <string name="download_channel_name">Tải xuống</string>
     <string name="download_channel_description">Các bài hát đang được lưu vào thư mục Nhạc của bạn</string>
@@ -37,7 +37,7 @@
     <string name="auto_recents">Gần đây</string>
     <string name="auto_liked">Bài hát đã thích</string>
     <string name="auto_login_title">Đăng nhập YouTube trên điện thoại</string>
-    <string name="auto_login_subtitle">Mở Laya trên điện thoại để đăng nhập</string>
+    <string name="auto_login_subtitle">Mở GripS trên điện thoại để đăng nhập</string>
     <string name="auto_empty_recents_title">Chưa có bài hát gần đây</string>
     <string name="auto_empty_recents_subtitle">Các bài hát bạn phát sẽ xuất hiện ở đây</string>
     <string name="auto_empty_quick_picks_title">Không có gợi ý</string>
@@ -117,10 +117,10 @@
     <string name="dolby_atmos_open_failed">Không thể mở cài đặt Dolby Atmos</string>
     <string name="update_available">Có bản cập nhật mới: v%1$s</string>
     <string name="software_update">Cập nhật phần mềm</string>
-    <string name="update_available_body">Laya %1$s đã sẵn sàng để tải xuống.</string>
-    <string name="update_downloading_body">Đang tải xuống Laya %1$s…</string>
-    <string name="update_ready_body">Laya %1$s đã sẵn sàng để cài đặt.</string>
-    <string name="update_failed_body">Không thể tải xuống Laya %1$s.</string>
+    <string name="update_available_body">GripS %1$s đã sẵn sàng để tải xuống.</string>
+    <string name="update_downloading_body">Đang tải xuống GripS %1$s…</string>
+    <string name="update_ready_body">GripS %1$s đã sẵn sàng để cài đặt.</string>
+    <string name="update_failed_body">Không thể tải xuống GripS %1$s.</string>
     <string name="download_now">Tải ngay</string>
     <string name="install_now">Cài đặt ngay</string>
     <string name="later">Để sau</string>
@@ -138,7 +138,7 @@
     <string name="personalized_recommendations">Nhận các đề xuất dành riêng cho bạn</string>
     <string name="play_next">Phát tiếp theo</string>
     <string name="queue">Hàng đợi</string>
-    <string name="source_unrecognised">Laya không nhận dạng được liên kết đó</string>
+    <string name="source_unrecognised">GripS không nhận dạng được liên kết đó</string>
     <string name="source_already_added">Đã được thêm dưới tên %1$s</string>
     <string name="source_setup_required">Nhấn để hoàn tất thiết lập</string>
     <string name="source_skipped_by_quality">Không dùng trên %1$s · chất lượng được đặt thành %2$s</string>
@@ -155,7 +155,7 @@
     <string name="widget_previous">Trước</string>
     <string name="widget_artwork">Ảnh bìa album</string>
     <string name="widget_nothing_played">Chưa phát bài nào</string>
-    <string name="widget_open_laya">Mở Laya</string>
+    <string name="widget_open_laya">Mở GripS</string>
     <string name="widget_preview_title">Tên bài hát</string>
     <string name="widget_preview_artist">Nghệ sĩ</string>
     <string name="download_quality">Chất lượng tải xuống</string>
@@ -185,7 +185,7 @@
     <string name="cancel_all">Hủy tất cả</string>
     <string name="language">Ngôn ngữ</string>
     <string name="app_language">Ngôn ngữ ứng dụng</string>
-    <string name="app_language_description">Chọn ngôn ngữ sử dụng trong Laya.</string>
+    <string name="app_language_description">Chọn ngôn ngữ sử dụng trong GripS.</string>
     <string name="english">Tiếng Anh</string>
     <string name="spanish">Tiếng Tây Ban Nha</string>
     <string name="french">Tiếng Pháp</string>
@@ -236,7 +236,7 @@
     <string name="skip_silence_subtitle">Cắt bớt các khoảng lặng dài hơn 1 giây</string>
     <string name="equalizer">Bộ chỉnh âm</string>
     <string name="equalizer_subtitle">Bảng điều khiển hệ thống của thiết bị</string>
-    <string name="equalizer_footer">Định hình âm thanh bên trong Laya trước khi đến hệ thống.</string>
+    <string name="equalizer_footer">Định hình âm thanh bên trong GripS trước khi đến hệ thống.</string>
     <string name="equalizer_dynamic">Động</string>
     <string name="equalizer_manual">Thủ công</string>
     <string name="equalizer_tone">Âm sắc</string>
@@ -257,7 +257,7 @@
     <string name="equalizer_float_title">Hiện không hoạt động</string>
     <string name="system_equalizer">Bộ cân bằng âm thanh hệ thống</string>
     <string name="system_equalizer_subtitle">Bảng điều khiển riêng của thiết bị</string>
-    <string name="system_equalizer_footer">Chạy sau bộ của Laya, trên toàn bộ phiên âm thanh. Dùng cả hai thì cả hai cùng áp dụng.</string>
+    <string name="system_equalizer_footer">Chạy sau bộ của GripS, trên toàn bộ phiên âm thanh. Dùng cả hai thì cả hai cùng áp dụng.</string>
     <string name="eq_preset_flat">Phẳng</string>
     <string name="eq_preset_acoustic">Acoustic</string>
     <string name="eq_preset_bass_boost">Tăng âm trầm</string>
@@ -327,10 +327,10 @@
     <string name="beta">Beta</string>
     <string name="refresh_rate">Tần số quét</string>
     <string name="high_performance_before_enabling">Trước khi bật</string>
-    <string name="high_performance_battery_warning">Trước tiên hãy đặt mức sử dụng pin của Laya thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên.</string>
+    <string name="high_performance_battery_warning">Trước tiên hãy đặt mức sử dụng pin của GripS thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên.</string>
     <string name="open_battery_settings">Mở cài đặt pin</string>
     <string name="enable_high_performance_title">Bật chế độ hiệu năng cao?</string>
-    <string name="enable_high_performance_confirmation">Chỉ bật nếu mức sử dụng pin của Laya được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu.</string>
+    <string name="enable_high_performance_confirmation">Chỉ bật nếu mức sử dụng pin của GripS được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu.</string>
     <string name="enable">Bật</string>
     <string name="not_yet">Chưa bật</string>
     <string name="activity">Hoạt động</string>
@@ -341,7 +341,7 @@
     <string name="activity_playing">Đang phát</string>
     <string name="activity_watching">Đang xem</string>
     <string name="add_addon">Thêm tiện ích mở rộng</string>
-    <string name="add_addon_detail">Trỏ Laya tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết</string>
+    <string name="add_addon_detail">Trỏ GripS tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết</string>
     <string name="add_to_queue">Thêm vào hàng đợi</string>
     <string name="after_this_song">Sau bài hát này</string>
     <string name="always_on">Luôn bật</string>
@@ -379,7 +379,7 @@
     <string name="discord_button_variables">{song_name}, {artist_name} và {album_name} sẽ được thay thế bằng bài hát hiện tại.</string>
     <string name="discord_buttons_footer">{song_name}, {artist_name} và {album_name} sẽ được thay thế bằng bài hát. Nút đầu tiên mở bài hát trên YouTube Music và nút thứ hai mở dự án này.</string>
     <string name="discord_presence_footer">Thẻ sẽ cập nhật khi bài hát, vị trí phát hoặc trạng thái phát thay đổi. Thẻ sẽ biến mất khi dừng phát.</string>
-    <string name="discord_sign_in_footer">Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào Laya.</string>
+    <string name="discord_sign_in_footer">Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào GripS.</string>
     <string name="discord_token">Token Discord</string>
     <string name="discord_token_description">Dán mã token tài khoản Discord của bạn. Token được mã hóa an toàn trên thiết bị này và chỉ được gửi đến Discord.</string>
     <string name="discord_token_rejected">Discord đã từ chối token đó.</string>
@@ -463,7 +463,7 @@
     <string name="played_by">Phát bởi %1$s</string>
     <string name="shared_link">Liên kết đã chia sẻ</string>
     <string name="radio_started">Đã bắt đầu radio %1$s</string>
-    <string name="saved_to_laya_folder">Đã lưu vào Music/Laya</string>
+    <string name="saved_to_laya_folder">Đã lưu vào Music/GripS</string>
     <string name="nothing_downloading">Không có nội dung đang tải</string>
     <string name="nothing_to_explore">Hiện không có gì để khám phá</string>
     <string name="no_youtube_music_results">Không có kết quả nào từ YouTube Music</string>
@@ -534,7 +534,7 @@
     <string name="max_delay_subtitle">Độ trễ scrobble tối đa tính bằng giây</string>
     <string name="min_song_duration">Thời lượng bài hát tối thiểu</string>
     <string name="min_song_duration_subtitle">Các bài hát ngắn hơn sẽ không được scrobble</string>
-    <string name="addon_url_description">Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. Laya sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn.</string>
+    <string name="addon_url_description">Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. GripS sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn.</string>
     <string name="monthly_listeners">%1$s người nghe hàng tháng</string>
     <string name="name">Tên</string>
     <string name="no_lyrics_for_track">Không có lời cho bài hát này</string>
@@ -584,7 +584,7 @@
     <string name="signing_in">Đang đăng nhập…</string>
     <string name="sleep_timer">Hẹn giờ tắt</string>
     <string name="sources_no_lossless">Không có nguồn nào được bật có thể cung cấp âm thanh Lossless. Hãy thêm tiện ích mở rộng để phát các tệp Lossless mà không cần chuyển mã.</string>
-    <string name="sources_order_footer">Nếu một nguồn không có bản nhạc hoặc không thể kết nối, Laya sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn.</string>
+    <string name="sources_order_footer">Nếu một nguồn không có bản nhạc hoặc không thể kết nối, GripS sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn.</string>
     <string name="sources_order_header">Các nguồn nhạc, được thử theo thứ tự này</string>
     <string name="sources_quality_capped">Kết nối này được đặt dưới chất lượng Cao, vì vậy luồng phát sẽ được chuyển mã để phù hợp giới hạn đó. Việc tải xuống không bị ảnh hưởng.</string>
     <string name="sources_subtitle">Nguồn cung cấp âm thanh và thứ tự ưu tiên</string>
@@ -614,7 +614,7 @@
     <string name="biggest_day_note">Ngày bạn nghe nhiều nhất là %1$s với %2$s thời gian nghe.</string>
     <string name="close_replay">Đóng Replay</string>
     <string name="couldnt_draw_picture">Không thể tạo hình ảnh</string>
-    <string name="default_replay_holder">Người nghe Laya</string>
+    <string name="default_replay_holder">Người nghe GripS</string>
     <string name="different_albums">Album khác nhau</string>
     <string name="genres_pending">Các thể loại sẽ xuất hiện khi lịch sử nghe nhạc của bạn nhiều hơn</string>
     <string name="hour_am">%1$d SA</string>
@@ -639,7 +639,7 @@
     <string name="replay_artist_end"> liên tục quay trở lại.</string>
     <string name="replay_artist_focus">Một nghệ sĩ</string>
     <string name="replay_artist_start">Suốt cả tháng, </string>
-    <string name="replay_empty_description">Hãy nghe thêm một chút và Laya sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay.</string>
+    <string name="replay_empty_description">Hãy nghe thêm một chút và GripS sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay.</string>
     <string name="replay_genre_end"> đã định hình gu âm nhạc của bạn.</string>
     <string name="replay_genre_focus">Thể loại của bạn</string>
     <string name="replay_genre_start">Cùng nhau, </string>
@@ -664,7 +664,7 @@
     <string name="top_song">Bài hát hàng đầu</string>
     <string name="your_biggest_day">Ngày nghe nhiều nhất: %1$s</string>
     <string name="your_listening_experience">Trải nghiệm nghe nhạc của bạn</string>
-    <string name="your_replay">Laya Replay của bạn</string>
+    <string name="your_replay">GripS Replay của bạn</string>
     <plurals name="replay_artist_count">
         <item quantity="other">%1$s nghệ sĩ</item>
     </plurals>
@@ -727,7 +727,7 @@
     </plurals>
     <string name="no_local_albums">Chưa có mục nào ở đây thuộc về một album hoặc danh sách phát. Tải xuống toàn bộ album hoặc danh sách phát và nội dung sẽ xuất hiện ở đây.</string>
     <string name="play_your_replay">Phát Replay của bạn</string>
-    <string name="counted_on_device_with_laya">Được thống kê trên thiết bị này bằng Laya</string>
+    <string name="counted_on_device_with_laya">Được thống kê trên thiết bị này bằng GripS</string>
     <string name="this_month">Tháng này</string>
     <string name="this_year">Năm nay</string>
     <string name="all_time">Tất cả thời gian</string>
@@ -802,7 +802,7 @@
     <string name="listen_together_code">Mã nhóm nghe</string>
     <string name="listen_together_code_footer">Đọc to hoặc gửi mã. Không dùng O và I, nên chữ “o” luôn là số không.</string>
     <string name="copy_code">Sao chép mã</string>
-    <string name="listen_together_share_text">Nghe cùng tôi trên Laya — mã nhóm nghe %1$s</string>
+    <string name="listen_together_share_text">Nghe cùng tôi trên GripS — mã nhóm nghe %1$s</string>
     <string name="listen_together_now_playing">Đang phát</string>
     <string name="listen_together_nothing_playing">Chưa phát bài nào</string>
     <string name="listen_together_listening">Đang nghe · %1$d trên %2$d</string>

@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">হোম আর এক্সপ্লোরে গান খুঁজুন। আপনার সেভ করা সবকিছু লাইব্রেরিতে থাকে।</string>
     <string name="tv_all_set_title">সব তৈরি</string>
     <string name="tv_allow_access">অ্যাক্সেস দিন</string>
-    <string name="tv_allow_access_message">এই টিভি আর যুক্ত USB ড্রাইভের গান পড়তে Laya-র অনুমতি দরকার।</string>
+    <string name="tv_allow_access_message">এই টিভি আর যুক্ত USB ড্রাইভের গান পড়তে GripS-র অনুমতি দরকার।</string>
     <string name="tv_allow_access_title">গানে অ্যাক্সেসের অনুমতি দিন</string>
     <string name="tv_already_in">“%1$s”-এ আগেই আছে</string>
     <string name="tv_app_lock">অ্যাপ লক (৪ সংখ্যার পিন)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">এই গান শেষ হলে একই ধরনের গান চলবে।</string>
     <string name="tv_best_part_button">সেরা অংশের বোতাম</string>
     <string name="tv_blurb_account">আপনার লাইব্রেরি, প্লেলিস্ট আর সুপারিশ এই অ্যাকাউন্ট থেকে আসে।</string>
-    <string name="tv_blurb_appearance">Laya-র পেজগুলোর পেছনের ব্যাকগ্রাউন্ড।</string>
+    <string name="tv_blurb_appearance">GripS-র পেজগুলোর পেছনের ব্যাকগ্রাউন্ড।</string>
     <string name="tv_blurb_artist_signatures">Apple Music-এ টাইটেল লোগো না থাকলে শিল্পীর পেজে হাতে লেখা স্বাক্ষর দেখায়।</string>
     <string name="tv_blurb_automix">টেম্পো মিলিয়ে একটা গান পরের গানে মিশিয়ে দেয়।</string>
     <string name="tv_blurb_autoplay">কিউ শেষ হলে আপনি যা শুনছিলেন তার মতো গান চালাতে থাকে।</string>
     <string name="tv_blurb_best_part">প্লেয়ারে একটি বোতাম, যা গানের সবচেয়ে বেশি রিপ্লে হওয়া অংশে চলে যায়।</string>
     <string name="tv_blurb_crossfade">একটা গান ফেড আউট হওয়ার সাথে পরেরটা ফেড ইন হয়। সময় বদলাতে সিলেক্ট করুন।</string>
-    <string name="tv_blurb_default">এই টিভিতে Laya-র প্লেব্যাক, সাউন্ড আর ডিসপ্লের পছন্দ।</string>
+    <string name="tv_blurb_default">এই টিভিতে GripS-র প্লেব্যাক, সাউন্ড আর ডিসপ্লের পছন্দ।</string>
     <string name="tv_blurb_equalizer">প্রিসেট বা নিজের সাতটি ব্যান্ড দিয়ে সাউন্ড সাজান।</string>
     <string name="tv_blurb_interface_size">সবকিছু বড় বা ছোট করে। সাইজ বদলাতে সিলেক্ট করুন।</string>
     <string name="tv_blurb_lyrics_sources">কোন লিরিক্স ডেটাবেসে খোঁজা হবে আর কোন ক্রমে, তা বেছে নিন।</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">যা চলছে তার কোডেক, বিটরেট আর স্যাম্পল রেট দেখায়।</string>
     <string name="tv_blurb_synced_lyrics">গানের সঙ্গে লাইন ধরে ধরে এগিয়ে চলা লিরিক্স।</string>
     <string name="tv_blurb_system_font">SF Pro-র বদলে আপনার টিভির ফন্টে লেখা দেখায়।</string>
-    <string name="tv_blurb_update">টিভির জন্য Laya-র নতুন ভার্সন ডাউনলোড ও ইনস্টল করুন।</string>
+    <string name="tv_blurb_update">টিভির জন্য GripS-র নতুন ভার্সন ডাউনলোড ও ইনস্টল করুন।</string>
     <string name="tv_blurb_usb_dac">USB DAC যুক্ত থাকলে অডিও কোনো বদল ছাড়াই সরাসরি সেখানে পাঠায়।</string>
     <string name="tv_bring_library">আপনার লাইব্রেরি, প্লেলিস্ট আর সুপারিশ নিয়ে আসুন। এটা পরে সেটিংসেও করা যাবে।</string>
     <string name="tv_browse_music">গান ব্রাউজ করুন</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">ইন্টারফেসের সাইজ</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">সর্বশেষ রিলিজ</string>
-    <string name="tv_laya_will_use">Laya %1$s-এর লাইব্রেরি আর সুপারিশ ব্যবহার করবে।</string>
+    <string name="tv_laya_will_use">GripS %1$s-এর লাইব্রেরি আর সুপারিশ ব্যবহার করবে।</string>
     <string name="tv_liked_songs">পছন্দের গান</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">লাভ</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">প্রস্থ</string>
     <string name="tv_romanize_lyrics">লিরিক্স রোমানাইজ করুন</string>
     <string name="tv_scan_or_open">কোডটি স্ক্যান করুন, অথবা %1$s খুলুন।</string>
-    <string name="tv_scrobbling_message">এগুলো Laya ফোন অ্যাপে কানেক্ট করুন; টিভি একই অ্যাকাউন্ট ব্যবহার করে।</string>
+    <string name="tv_scrobbling_message">এগুলো GripS ফোন অ্যাপে কানেক্ট করুন; টিভি একই অ্যাকাউন্ট ব্যবহার করে।</string>
     <string name="tv_search_laya_message">গান, অ্যালবাম, শিল্পী আর প্লেলিস্ট খুঁজুন।</string>
-    <string name="tv_search_laya_title">Laya-তে খুঁজুন</string>
+    <string name="tv_search_laya_title">GripS-তে খুঁজুন</string>
     <string name="tv_search_placeholder">শিল্পী, গান, অ্যালবাম আর আরও অনেক কিছু</string>
     <string name="tv_seconds_short">%1$d সে.</string>
     <string name="tv_select_row_hint">চালু বা বন্ধ করতে একটি সারি সিলেক্ট করুন।</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">টিভি অ্যাপ</string>
     <string name="tv_unlove">আনলাভ</string>
     <string name="tv_up_next">এরপর</string>
-    <string name="tv_update_available_title">Laya %1$s উপলব্ধ</string>
+    <string name="tv_update_available_title">GripS %1$s উপলব্ধ</string>
     <string name="tv_update_available_value">%1$s উপলব্ধ</string>
     <string name="tv_update_downloaded">ডাউনলোড হয়েছে। আপডেট করতে এখনই ইনস্টল সিলেক্ট করুন।</string>
     <string name="tv_update_scan">GitHub থেকে এই আপডেট পেতে ফোন দিয়ে কোডটি স্ক্যান করুন।</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">ভিডিওর মান</string>
     <string name="tv_video_quality_title">ভিডিওর মান</string>
     <string name="tv_welcome_message">আপনার গান, বড় পর্দার জন্য তৈরি।</string>
-    <string name="tv_welcome_title">Laya-তে স্বাগতম</string>
+    <string name="tv_welcome_title">GripS-তে স্বাগতম</string>
     <string name="tv_whos_watching">কে দেখছেন?</string>
     <string name="tv_your_account">আপনার অ্যাকাউন্ট</string>
     <string name="tv_your_mixes">আপনার মিক্স</string>

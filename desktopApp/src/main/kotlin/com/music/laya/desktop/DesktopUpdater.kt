@@ -64,7 +64,7 @@ internal object DesktopUpdater {
         when {
             DesktopPlatform.isWindows -> {
                 // <install>\runtime is the bundled JRE; the launcher sits beside it.
-                val exe = launcher ?: javaHome.parentFile?.parentFile?.resolve("Laya.exe")
+                val exe = launcher ?: javaHome.parentFile?.parentFile?.resolve("GripS.exe")
                 exe?.takeIf { it.isFile }?.let(Target::Windows)
             }
             DesktopPlatform.isMac -> {
@@ -132,7 +132,7 @@ internal object DesktopUpdater {
                 val script = File(dir, "install.cmd").apply { writeText(WINDOWS_SCRIPT) }
                 // `start` detaches it and keeps its console minimised. Its first quoted argument is
                 // the window title — Java quotes this one because of the space.
-                listOf("cmd", "/c", "start", "Laya update", "/min", "cmd", "/c", script.absolutePath,
+                listOf("cmd", "/c", "start", "GripS update", "/min", "cmd", "/c", script.absolutePath,
                     pid, ready.file.absolutePath, target.launcher.absolutePath)
             }
             is Target.Mac -> {
@@ -171,7 +171,7 @@ internal object DesktopUpdater {
 
     private fun request(url: String) = HttpRequest.newBuilder(URI(url))
         .timeout(Duration.ofMinutes(10))
-        .header("User-Agent", "Laya/${DesktopUpdateChecker.currentVersion}")
+        .header("User-Agent", "GripS/${DesktopUpdateChecker.currentVersion}")
         .build()
 
     private fun sha256(file: File): String {

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds an unsigned (ad-hoc signed) Laya IPA for sideloading.
+# Builds an unsigned (ad-hoc signed) GripS IPA for sideloading.
 # Usage: scripts/build-ios-ipa.sh 1.9.6
 set -euo pipefail
 V="${1:?usage: $0 <version>}"
@@ -16,7 +16,7 @@ xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp -configuration Releas
   -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/dd \
   MARKETING_VERSION="$V" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
 
-APP=build/dd/Build/Products/Release-iphoneos/Laya.app
+APP=build/dd/Build/Products/Release-iphoneos/GripS.app
 find "$APP" -type d -empty -delete
 for f in "$APP"/Frameworks/*.framework; do codesign --force --sign - --timestamp=none "$f"; done
 codesign --force --sign - --timestamp=none --generate-entitlement-der \
@@ -25,5 +25,5 @@ codesign --force --sign - --timestamp=none --generate-entitlement-der \
   --entitlements iosApp/iosApp/iosApp.entitlements "$APP"
 
 rm -rf build/ipa && mkdir -p build/ipa/Payload && cp -R "$APP" build/ipa/Payload/
-(cd build/ipa && zip -qry "../Laya-$V-ios.ipa" Payload)
-echo "Built build/Laya-$V-ios.ipa"
+(cd build/ipa && zip -qry "../GripS-$V-ios.ipa" Payload)
+echo "Built build/GripS-$V-ios.ipa"

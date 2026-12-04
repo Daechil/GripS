@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Laya</string>
+    <string name="app_name">GripS</string>
     <string name="playback_channel_name">מתנגן כעת</string>
     <string name="download_channel_name">הורדות</string>
     <string name="download_channel_description">שירים שנשמרים בתיקיית המוזיקה שלך</string>
@@ -96,10 +96,10 @@
     <string name="dolby_atmos_open_failed">לא ניתן לפתוח את הגדרות Dolby Atmos</string>
     <string name="update_available">עדכון זמין: גרסה %1$s</string>
     <string name="software_update">עדכון תוכנה</string>
-    <string name="update_available_body">laya %1$s זמין להורדה.</string>
-    <string name="update_downloading_body">מוריד את laya %1$s…</string>
-    <string name="update_ready_body">laya %1$s מוכן להתקנה.</string>
-    <string name="update_failed_body">לא ניתן היה להוריד את laya %1$s.</string>
+    <string name="update_available_body">GripS %1$s זמין להורדה.</string>
+    <string name="update_downloading_body">מוריד את GripS %1$s…</string>
+    <string name="update_ready_body">GripS %1$s מוכן להתקנה.</string>
+    <string name="update_failed_body">לא ניתן היה להוריד את GripS %1$s.</string>
     <string name="download_now">הורדה עכשיו</string>
     <string name="install_now">התקנה עכשיו</string>
     <string name="later">מאוחר יותר</string>
@@ -127,7 +127,7 @@
     <string name="widget_previous">הקודם</string>
     <string name="widget_artwork">עטיפת אלבום</string>
     <string name="widget_nothing_played">עדיין לא הושמע דבר</string>
-    <string name="widget_open_laya">פתיחת Laya</string>
+    <string name="widget_open_laya">פתיחת GripS</string>
     <string name="widget_preview_title">שם השיר</string>
     <string name="widget_preview_artist">אמן</string>
     <string name="download_quality">איכות הורדה</string>
@@ -150,7 +150,7 @@
     <string name="cancel_all">ביטול הכול</string>
     <string name="language">שפה</string>
     <string name="app_language">שפת האפליקציה</string>
-    <string name="app_language_description">בחירת השפה שבה ישתמש Laya.</string>
+    <string name="app_language_description">בחירת השפה שבה ישתמש GripS.</string>
     <string name="english">אנגלית</string>
     <string name="spanish">ספרדית</string>
     <string name="french">צרפתית</string>
@@ -233,10 +233,10 @@
     <string name="beta">בטא</string>
     <string name="refresh_rate">קצב רענון</string>
     <string name="high_performance_before_enabling">לפני ההפעלה</string>
-    <string name="high_performance_battery_warning">תחילה הגדר את השימוש בסוללה של Laya ללא הגבלה. קצבי רענון גבוהים צורכים יותר סוללה, מעבד ומאיץ גרפי, ועשויים לחמם את המכשיר.</string>
+    <string name="high_performance_battery_warning">תחילה הגדר את השימוש בסוללה של GripS ללא הגבלה. קצבי רענון גבוהים צורכים יותר סוללה, מעבד ומאיץ גרפי, ועשויים לחמם את המכשיר.</string>
     <string name="open_battery_settings">פתח הגדרות סוללה</string>
     <string name="enable_high_performance_title">להפעיל מצב ביצועים גבוהים?</string>
-    <string name="enable_high_performance_confirmation">הפעל רק אם השימוש בסוללה של Laya מוגדר ללא הגבלה. אנדרואיד עדיין יכולה להגביל את קצב הרענון כשהמכשיר חם או כשהסוללה חלשה.</string>
+    <string name="enable_high_performance_confirmation">הפעל רק אם השימוש בסוללה של GripS מוגדר ללא הגבלה. אנדרואיד עדיין יכולה להגביל את קצב הרענון כשהמכשיר חם או כשהסוללה חלשה.</string>
     <string name="enable">הפעל</string>
     <string name="not_yet">עדיין לא</string>
     <string name="activity">פעילות</string>
@@ -277,7 +277,7 @@
     <string name="discord_button_variables">{song_name}, {artist_name} ו-{album_name} מוחלפים בשיר הנוכחי.</string>
     <string name="discord_buttons_footer">{song_name}, {artist_name} ו-{album_name} מוחלפים בשיר. הכפתור הראשון פותח את השיר ב-YouTube Music והשני פותח פרויקט זה.</string>
     <string name="discord_presence_footer">הכרטיס מתעדכן כאשר הרצועה, המיקום או מצב ההפעלה משתנים. הוא נמחק כאשר ההפעלה נפסקת.</string>
-    <string name="discord_sign_in_footer">הכניסה פותחת את עמוד ההתחברות של דיסקורד. שום דבר אינו מוקלד ב-Laya.</string>
+    <string name="discord_sign_in_footer">הכניסה פותחת את עמוד ההתחברות של דיסקורד. שום דבר אינו מוקלד ב-GripS.</string>
     <string name="discord_token">אסימון דיסקורד</string>
     <string name="discord_token_description">הדבק את אסימון החשבון שלך בדיסקורד. הוא נשאר מוצפן על המכשיר הזה ונשלח רק לדיסקורד.</string>
     <string name="discord_token_rejected">דיסקורד דחתה את האסימון הזה.</string>
@@ -330,7 +330,7 @@
     <string name="downloads_finished">הורדות · הסתיימו</string>
     <string name="downloading_progress">מוריד · %1$d%%</string>
     <string name="starting">מתחיל</string>
-    <string name="saved_to_laya_folder">נשמר ב-Music/Laya</string>
+    <string name="saved_to_laya_folder">נשמר ב-Music/GripS</string>
     <string name="nothing_downloading">שום דבר לא יורד</string>
     <string name="nothing_to_explore">אין מה לחקור כרגע</string>
     <string name="no_youtube_music_results">אין תוצאות מ-YouTube Music</string>
@@ -421,7 +421,7 @@
     <string name="signing_in">מתחבר…</string>
     <string name="sleep_timer">טיימר שינה</string>
     <string name="sources_no_lossless">שום מקור מופעל אינו יכול לספק שמע ללא אובדן נתונים. הוסף מודול מותאם אישית כדי להפעיל קבצים זמינים ללא אובדן נתונים ללא המרה.</string>
-    <string name="sources_order_footer">אם למקור אין רצועה, Laya מנסה את הבא. מקורות מעל YouTube יכולים להחליפו כשהם מוצאים גרסה טובה יותר.</string>
+    <string name="sources_order_footer">אם למקור אין רצועה, GripS מנסה את הבא. מקורות מעל YouTube יכולים להחליפו כשהם מוצאים גרסה טובה יותר.</string>
     <string name="sources_order_header">מקורות, נוסו בסדר זה</string>
     <string name="sources_quality_capped">חיבור זה מוגדר מתחת לאיכות גבוהה, ולכן השידורים מומרים כדי להתאים למגבלה. הורדות אינן מושפעות.</string>
     <string name="sources_subtitle">מאיפה מגיע האודיו והסדר שבו נעשה שימוש</string>
@@ -449,7 +449,7 @@
     <string name="biggest_day_note">היום הגדול ביותר שלך היה %1$s עם %2$s של האזנה.</string>
     <string name="close_replay">סגור Replay</string>
     <string name="couldnt_draw_picture">לא ניתן ליצור תמונה</string>
-    <string name="default_replay_holder">מאזין Laya</string>
+    <string name="default_replay_holder">מאזין GripS</string>
     <string name="different_albums">אלבומים שונים</string>
     <string name="genres_pending">ז\'אנרים יופיעו ככל שהיסטוריית ההאזנה שלך תגדל</string>
     <string name="hour_am">%1$d AM</string>
@@ -475,7 +475,7 @@
     <string name="replay_artist_end"> המשיך לחזור.</string>
     <string name="replay_artist_focus">אמן אחד</string>
     <string name="replay_artist_start">כל החודש, </string>
-    <string name="replay_empty_description">האזן קצת יותר ו-Laya יהפוך את ההיסטוריה שלך ל-Replay.</string>
+    <string name="replay_empty_description">האזן קצת יותר ו-GripS יהפוך את ההיסטוריה שלך ל-Replay.</string>
     <string name="replay_genre_end"> עיצבו את הצליל שלך.</string>
     <string name="replay_genre_focus">הז\'אנרים שלך</string>
     <string name="replay_genre_start">ביחד, </string>
@@ -554,7 +554,7 @@
     <string name="no_listening_history">אין היסטוריית האזנה</string>
     <string name="no_local_albums">שום דבר כאן לא שייך עדיין לאלבום או רשימת השמעה. הורד אלבום מלא או רשימת השמעה והם יופיעו כאן.</string>
     <string name="play_your_replay">הפעל את ה-Replay שלך</string>
-    <string name="counted_on_device_with_laya">נספר במכשיר זה עם Laya</string>
+    <string name="counted_on_device_with_laya">נספר במכשיר זה עם GripS</string>
     <string name="this_month">החודש</string>
     <string name="this_year">השנה</string>
     <string name="all_time">כל הזמן</string>
@@ -666,7 +666,7 @@
     <string name="listen_together_code">קוד המסיבה</string>
     <string name="listen_together_code_footer">הקריאו אותו או שלחו אותו. האותיות O ו-I אינן בשימוש, ולכן O היא תמיד אפס.</string>
     <string name="copy_code">העתקת הקוד</string>
-    <string name="listen_together_share_text">תאזינו איתי ב-Laya — קוד מסיבה %1$s</string>
+    <string name="listen_together_share_text">תאזינו איתי ב-GripS — קוד מסיבה %1$s</string>
     <string name="listen_together_now_playing">מתנגן כעת</string>
     <string name="listen_together_nothing_playing">עוד לא מתנגן כלום</string>
     <string name="listen_together_listening">מאזינים · %1$d מתוך %2$d</string>
@@ -692,7 +692,7 @@
     <string name="auto_recents">אחרונים</string>
     <string name="auto_liked">שירים שאהבתי</string>
     <string name="auto_login_title">התחברו ל-YouTube בטלפון</string>
-    <string name="auto_login_subtitle">פתחו את Laya בטלפון כדי להתחבר</string>
+    <string name="auto_login_subtitle">פתחו את GripS בטלפון כדי להתחבר</string>
     <string name="auto_empty_recents_title">אין שירים אחרונים</string>
     <string name="auto_empty_recents_subtitle">שירים שתנגנו יופיעו כאן</string>
     <string name="auto_empty_quick_picks_title">אין הצעות</string>
@@ -718,7 +718,7 @@
     <string name="channel_session_unavailable">אין עדיין סשן כאן — פתח תחילה את YouTube Music</string>
     <string name="channel_switch_instructions">החלף באמצעות האווטאר, ואז לחץ על \'השתמש בערוץ זה\'</string>
     <string name="use_this_channel">השתמש בערוץ זה</string>
-    <string name="source_unrecognised">Laya לא זיהה את הקישור הזה</string>
+    <string name="source_unrecognised">GripS לא זיהה את הקישור הזה</string>
     <string name="source_already_added">כבר נוסף בתור %1$s</string>
     <string name="source_skipped_by_quality">לא בשימוש ב-%1$s · איכות הוגדרה ל-%2$s</string>
     <string name="convert_to_audio">המר לאודיו</string>
@@ -740,7 +740,7 @@
     <string name="automix_mode_performance">ביצועים</string>
     <string name="automix_mode_performance_subtitle">4 תהליכונים · ניתוח מהיר ביותר · שימוש מוגבר בסוללה</string>
     <string name="automix_phrase_auto">אוטומטי</string>
-    <string name="equalizer_footer">מעצב את הצליל בתוך Laya, לפני שהוא מגיע למערכת.</string>
+    <string name="equalizer_footer">מעצב את הצליל בתוך GripS, לפני שהוא מגיע למערכת.</string>
     <string name="equalizer_dynamic">דינמי</string>
     <string name="equalizer_manual">ידני</string>
     <string name="equalizer_tone">גוון</string>
@@ -761,7 +761,7 @@
     <string name="equalizer_float_title">לא פועל כרגע</string>
     <string name="system_equalizer">אקולייזר מערכת</string>
     <string name="system_equalizer_subtitle">הלוח של המכשיר שלכם</string>
-    <string name="system_equalizer_footer">פועל אחרי זה של Laya, על כל סשן השמע. שימוש בשניהם מפעיל את שניהם.</string>
+    <string name="system_equalizer_footer">פועל אחרי זה של GripS, על כל סשן השמע. שימוש בשניהם מפעיל את שניהם.</string>
     <string name="eq_preset_flat">שטוח</string>
     <string name="eq_preset_acoustic">אקוסטי</string>
     <string name="eq_preset_bass_boost">הגברת בס</string>
@@ -785,7 +785,7 @@
     <string name="legacy_mesh_gradient">גרדיאנט רשת קלאסי</string>
     <string name="legacy_mesh_gradient_subtitle">מחזיר את כתמי הצבע הנעים מגרסה v1.5</string>
     <string name="add_addon">הוסף תוסף</string>
-    <string name="add_addon_detail">חבר את Laya לשרת תוספים</string>
+    <string name="add_addon_detail">חבר את GripS לשרת תוספים</string>
     <string name="translation_language">שפת תרגום</string>
     <string name="translation_language_description">השפה שאליה כפתור התרגום ממיר מילים.</string>
     <string name="translation_language_app_default">שפת האפליקציה</string>

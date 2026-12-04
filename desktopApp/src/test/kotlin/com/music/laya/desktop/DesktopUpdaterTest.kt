@@ -8,29 +8,29 @@ class DesktopUpdaterTest {
 
     private val hash = "a".repeat(64)
     private val sums = """
-        ${"b".repeat(64)}  Laya-1.8.3-macos-arm64.zip
-        $hash  Laya-1.8.3-windows-x64.msi
-        ${"C".repeat(64)} *Laya-1.8.3-linux-x86_64.AppImage
+        ${"b".repeat(64)}  GripS-1.8.3-macos-arm64.zip
+        $hash  GripS-1.8.3-windows-x64.msi
+        ${"C".repeat(64)} *GripS-1.8.3-linux-x86_64.AppImage
     """.trimIndent()
 
     @Test
     fun findsTheNamedFile() {
-        assertEquals(hash, DesktopUpdater.expectedHash(sums, "Laya-1.8.3-windows-x64.msi"))
+        assertEquals(hash, DesktopUpdater.expectedHash(sums, "GripS-1.8.3-windows-x64.msi"))
     }
 
     @Test
     fun readsBinaryModeAndLowercases() {
-        assertEquals("c".repeat(64), DesktopUpdater.expectedHash(sums, "Laya-1.8.3-linux-x86_64.AppImage"))
+        assertEquals("c".repeat(64), DesktopUpdater.expectedHash(sums, "GripS-1.8.3-linux-x86_64.AppImage"))
     }
 
     @Test
     fun unlistedOrPartialNamesAreNotTrusted() {
-        assertNull(DesktopUpdater.expectedHash(sums, "Laya-1.8.3-windows-x64-setup.exe"))
-        assertNull(DesktopUpdater.expectedHash(sums, "Laya-1.8.3-windows-x64"))
+        assertNull(DesktopUpdater.expectedHash(sums, "GripS-1.8.3-windows-x64-setup.exe"))
+        assertNull(DesktopUpdater.expectedHash(sums, "GripS-1.8.3-windows-x64"))
     }
 
     @Test
     fun aMalformedHashIsNotTrusted() {
-        assertNull(DesktopUpdater.expectedHash("abc123  Laya.msi", "Laya.msi"))
+        assertNull(DesktopUpdater.expectedHash("abc123  GripS.msi", "GripS.msi"))
     }
 }

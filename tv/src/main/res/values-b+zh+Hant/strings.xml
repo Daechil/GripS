@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">在「首頁」和「探索」中發掘音樂。你儲存的所有內容都在「資料庫」中。</string>
     <string name="tv_all_set_title">一切就緒</string>
     <string name="tv_allow_access">允許存取</string>
-    <string name="tv_allow_access_message">Laya 需要權限來讀取這台電視和已連接 USB 隨身碟上的音樂。</string>
+    <string name="tv_allow_access_message">GripS 需要權限來讀取這台電視和已連接 USB 隨身碟上的音樂。</string>
     <string name="tv_allow_access_title">允許存取音樂</string>
     <string name="tv_already_in">已在「%1$s」中</string>
     <string name="tv_app_lock">應用程式鎖定（4 位數 PIN 碼）</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">這首歌結束後將播放相似的音樂。</string>
     <string name="tv_best_part_button">精彩片段按鈕</string>
     <string name="tv_blurb_account">你的資料庫、播放列表和推薦均來自此帳戶。</string>
-    <string name="tv_blurb_appearance">Laya 各頁面的背景。</string>
+    <string name="tv_blurb_appearance">GripS 各頁面的背景。</string>
     <string name="tv_blurb_artist_signatures">當 Apple Music 沒有標題標誌時，在藝人頁面顯示手寫簽名。</string>
     <string name="tv_blurb_automix">依節奏配對，將一首歌平順銜接到下一首。</string>
     <string name="tv_blurb_autoplay">播放佇列結束後，繼續播放與你正在聽的音樂相似的內容。</string>
     <string name="tv_blurb_best_part">播放器上的按鈕，可跳到歌曲中大家最常重播的部分。</string>
     <string name="tv_blurb_crossfade">目前歌曲淡出的同時，下一首淡入。選取可變更時長。</string>
-    <string name="tv_blurb_default">Laya 在這台電視上的播放、聲音和顯示偏好設定。</string>
+    <string name="tv_blurb_default">GripS 在這台電視上的播放、聲音和顯示偏好設定。</string>
     <string name="tv_blurb_equalizer">透過預設或七個自訂頻段來調整音效。</string>
     <string name="tv_blurb_interface_size">讓所有內容變大或變小。選取可依序切換大小。</string>
     <string name="tv_blurb_lyrics_sources">選擇要查詢的歌詞資料庫及其順序。</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">顯示正在播放內容的編解碼器、位元率和取樣率。</string>
     <string name="tv_blurb_synced_lyrics">與歌曲同步、逐行捲動的歌詞。</string>
     <string name="tv_blurb_system_font">使用電視的字型而非 SF Pro 顯示文字。</string>
-    <string name="tv_blurb_update">下載並安裝 Laya for TV 的新版本。</string>
+    <string name="tv_blurb_update">下載並安裝 GripS for TV 的新版本。</string>
     <string name="tv_blurb_usb_dac">連接 USB DAC 時，將音訊原樣直接傳送到該裝置。</string>
     <string name="tv_bring_library">匯入你的資料庫、播放列表和推薦。你也可以稍後在「設定」中進行。</string>
     <string name="tv_browse_music">瀏覽音樂</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">介面大小</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">最新發行</string>
-    <string name="tv_laya_will_use">Laya 將使用%1$s的資料庫和推薦。</string>
+    <string name="tv_laya_will_use">GripS 將使用%1$s的資料庫和推薦。</string>
     <string name="tv_liked_songs">喜歡的歌曲</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">喜愛</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">寬度</string>
     <string name="tv_romanize_lyrics">歌詞羅馬拼音</string>
     <string name="tv_scan_or_open">掃描 QR 碼，或開啟 %1$s。</string>
-    <string name="tv_scrobbling_message">請在 Laya 手機應用程式中連接這些服務；電視使用相同的帳戶。</string>
+    <string name="tv_scrobbling_message">請在 GripS 手機應用程式中連接這些服務；電視使用相同的帳戶。</string>
     <string name="tv_search_laya_message">尋找歌曲、專輯、藝人和播放列表。</string>
-    <string name="tv_search_laya_title">搜尋 Laya</string>
+    <string name="tv_search_laya_title">搜尋 GripS</string>
     <string name="tv_search_placeholder">藝人、歌曲、專輯等</string>
     <string name="tv_seconds_short">%1$d 秒</string>
     <string name="tv_select_row_hint">選取一列以開啟或關閉。</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">電視應用程式</string>
     <string name="tv_unlove">取消喜愛</string>
     <string name="tv_up_next">接下來播放</string>
-    <string name="tv_update_available_title">Laya %1$s 現已推出</string>
+    <string name="tv_update_available_title">GripS %1$s 現已推出</string>
     <string name="tv_update_available_value">%1$s 可用</string>
     <string name="tv_update_downloaded">已下載。選取「立即安裝」以更新。</string>
     <string name="tv_update_scan">用手機掃描 QR 碼，從 GitHub 取得此更新。</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">影片畫質</string>
     <string name="tv_video_quality_title">影片畫質</string>
     <string name="tv_welcome_message">你的音樂，為大螢幕而生。</string>
-    <string name="tv_welcome_title">歡迎使用 Laya</string>
+    <string name="tv_welcome_title">歡迎使用 GripS</string>
     <string name="tv_whos_watching">誰在觀看？</string>
     <string name="tv_your_account">你的帳戶</string>
     <string name="tv_your_mixes">你的合輯</string>

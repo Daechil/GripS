@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Find music in Home and Explore. Everything you save is in Library.</string>
     <string name="tv_all_set_title">You\'re All Set</string>
     <string name="tv_allow_access">Allow Access</string>
-    <string name="tv_allow_access_message">Laya needs permission to read music on this TV and on connected USB drives.</string>
+    <string name="tv_allow_access_message">GripS needs permission to read music on this TV and on connected USB drives.</string>
     <string name="tv_allow_access_title">Allow Access to Music</string>
     <string name="tv_already_in">Already in “%1$s”</string>
     <string name="tv_app_lock">App Lock (4-Digit PIN)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Similar music will play when this song ends.</string>
     <string name="tv_best_part_button">Best Part Button</string>
     <string name="tv_blurb_account">Your library, playlists and recommendations come from this account.</string>
-    <string name="tv_blurb_appearance">The background behind Laya\'s pages.</string>
+    <string name="tv_blurb_appearance">The background behind GripS\'s pages.</string>
     <string name="tv_blurb_artist_signatures">Shows a handwritten signature on an artist\'s page when Apple Music has no title logo.</string>
     <string name="tv_blurb_automix">Blends one song into the next, matched to their tempo.</string>
     <string name="tv_blurb_autoplay">When the queue ends, keeps playing music similar to what you were listening to.</string>
     <string name="tv_blurb_best_part">A button on the player that skips to the part of the song people replay most.</string>
     <string name="tv_blurb_crossfade">Fades each song out as the next one fades in. Select to change the length.</string>
-    <string name="tv_blurb_default">Playback, sound and display preferences for Laya on this TV.</string>
+    <string name="tv_blurb_default">Playback, sound and display preferences for GripS on this TV.</string>
     <string name="tv_blurb_equalizer">Shape the sound with presets or seven bands of your own.</string>
     <string name="tv_blurb_interface_size">Makes everything larger or smaller. Select to step through sizes.</string>
     <string name="tv_blurb_lyrics_sources">Choose which lyric databases to ask, and in what order.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Shows the codec, bitrate and sample rate of what\'s playing.</string>
     <string name="tv_blurb_synced_lyrics">Lyrics that follow along with the song, line by line.</string>
     <string name="tv_blurb_system_font">Shows text in your TV\'s font instead of SF Pro.</string>
-    <string name="tv_blurb_update">Download and install the new version of Laya for TV.</string>
+    <string name="tv_blurb_update">Download and install the new version of GripS for TV.</string>
     <string name="tv_blurb_usb_dac">Sends audio straight to a connected USB DAC, unchanged, when one is attached.</string>
     <string name="tv_bring_library">Bring your library, playlists and recommendations. You can also do this later in Settings.</string>
     <string name="tv_browse_music">Browse Music</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Interface Size</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Latest Release</string>
-    <string name="tv_laya_will_use">Laya will use %1$s\'s library and recommendations.</string>
+    <string name="tv_laya_will_use">GripS will use %1$s\'s library and recommendations.</string>
     <string name="tv_liked_songs">Liked Songs</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Love</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Width</string>
     <string name="tv_romanize_lyrics">Romanize lyrics</string>
     <string name="tv_scan_or_open">Scan the code, or open %1$s.</string>
-    <string name="tv_scrobbling_message">Connect these on the Laya phone app; the TV uses the same accounts.</string>
+    <string name="tv_scrobbling_message">Connect these on the GripS phone app; the TV uses the same accounts.</string>
     <string name="tv_search_laya_message">Find songs, albums, artists and playlists.</string>
-    <string name="tv_search_laya_title">Search Laya</string>
+    <string name="tv_search_laya_title">Search GripS</string>
     <string name="tv_search_placeholder">Artists, Songs, Albums and More</string>
     <string name="tv_seconds_short">%1$d s</string>
     <string name="tv_select_row_hint">Select a row to turn it on or off.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">TV App</string>
     <string name="tv_unlove">Unlove</string>
     <string name="tv_up_next">Up Next</string>
-    <string name="tv_update_available_title">Laya %1$s Is Available</string>
+    <string name="tv_update_available_title">GripS %1$s Is Available</string>
     <string name="tv_update_available_value">%1$s Available</string>
     <string name="tv_update_downloaded">Downloaded. Select Install Now to update.</string>
     <string name="tv_update_scan">Scan the code with your phone to get this update from GitHub.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Video quality</string>
     <string name="tv_video_quality_title">Video Quality</string>
     <string name="tv_welcome_message">Your music, made for the big screen.</string>
-    <string name="tv_welcome_title">Welcome to Laya</string>
+    <string name="tv_welcome_title">Welcome to GripS</string>
     <string name="tv_whos_watching">Who\'s watching?</string>
     <string name="tv_your_account">your account</string>
     <string name="tv_your_mixes">Your Mixes</string>

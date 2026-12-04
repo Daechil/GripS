@@ -374,7 +374,7 @@ internal object DesktopAccounts {
     /** The keyring first, and a preference only when there is no keyring. */
     private fun writeCookie(accountId: String, cookie: String) {
         val stored = DesktopSecretStore.store(
-            label = DesktopStrings["d_laya_youtube_music_session", "Laya — YouTube Music session"],
+            label = DesktopStrings["d_laya_youtube_music_session", "GripS — YouTube Music session"],
             attributes = attributesFor(accountId),
             secret = cookie.toByteArray(Charsets.UTF_8),
         )

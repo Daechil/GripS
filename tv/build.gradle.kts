@@ -88,7 +88,7 @@ android {
     defaultConfig {
         // Its own id, so the TV app is a separate install from the phone app
         // rather than an upgrade over it (or under it).
-        applicationId = "com.music.laya.tv"
+        applicationId = "com.daechil.grips.tv"
         // 26 keeps reach wide; real-time blur (RenderEffect) kicks in on API 31+,
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
@@ -163,12 +163,12 @@ android {
     productFlavors {
         create("dev") {
             dimension = "env"
-            applicationId = "com.dev.laya.tv"
-            resValue("string", "app_name", "Laya TV")
+            applicationId = "com.daechil.grips.dev.tv"
+            resValue("string", "app_name", "GripS TV")
         }
         create("prod") {
             dimension = "env"
-            resValue("string", "app_name", "Laya TV")
+            resValue("string", "app_name", "GripS TV")
         }
     }
 
@@ -489,10 +489,10 @@ val verifyDevInstall = tasks.register("verifyDevInstall") {
             .drop(1)
             .mapNotNull { line -> line.split('\t').takeIf { it.size == 2 && it[1] == "device" }?.get(0) }
         serials.forEach { serial ->
-            logger.lifecycle("verifyDevInstall: compiling com.dev.laya on $serial")
+            logger.lifecycle("verifyDevInstall: compiling com.daechil.grips.dev.tv on $serial")
             ProcessBuilder(
                 adbPath, "-s", serial, "shell", "cmd", "package", "compile",
-                "-m", "verify", "-f", "com.dev.laya",
+                "-m", "verify", "-f", "com.daechil.grips.dev.tv",
             ).inheritIO().start().waitFor()
         }
     }

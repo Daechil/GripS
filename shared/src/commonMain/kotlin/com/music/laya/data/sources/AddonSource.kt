@@ -338,7 +338,7 @@ class AddonSource(
         if (answer.isEncrypted) {
             TrackLog.w(
                 TAG,
-                "${config.displayName}: $trackId came back encrypted, which Laya never asked for — passing",
+                "${config.displayName}: $trackId came back encrypted, which GripS never asked for — passing",
             )
             return null
         }

@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Muzykę znajdziesz w Głównej i w Odkrywaj. Wszystko, co zapiszesz, jest w Bibliotece.</string>
     <string name="tv_all_set_title">Wszystko gotowe</string>
     <string name="tv_allow_access">Zezwól na dostęp</string>
-    <string name="tv_allow_access_message">Laya potrzebuje uprawnień do odczytu muzyki na tym telewizorze i na podłączonych dyskach USB.</string>
+    <string name="tv_allow_access_message">GripS potrzebuje uprawnień do odczytu muzyki na tym telewizorze i na podłączonych dyskach USB.</string>
     <string name="tv_allow_access_title">Dostęp do muzyki</string>
     <string name="tv_already_in">Już w „%1$s”</string>
     <string name="tv_app_lock">Blokada aplikacji (4-cyfrowy PIN)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Gdy utwór się skończy, zagra podobna muzyka.</string>
     <string name="tv_best_part_button">Przycisk najlepszego fragmentu</string>
     <string name="tv_blurb_account">Twoja biblioteka, playlisty i rekomendacje pochodzą z tego konta.</string>
-    <string name="tv_blurb_appearance">Tło za stronami Laya.</string>
+    <string name="tv_blurb_appearance">Tło za stronami GripS.</string>
     <string name="tv_blurb_artist_signatures">Pokazuje odręczny podpis na stronie wykonawcy, gdy Apple Music nie ma logo z tytułem.</string>
     <string name="tv_blurb_automix">Płynnie łączy jeden utwór z następnym, dopasowując ich tempo.</string>
     <string name="tv_blurb_autoplay">Gdy kolejka się skończy, gra dalej muzykę podobną do tej, której słuchałeś.</string>
     <string name="tv_blurb_best_part">Przycisk w odtwarzaczu, który przeskakuje do fragmentu utworu odtwarzanego najczęściej.</string>
     <string name="tv_blurb_crossfade">Każdy utwór wycisza się, gdy następny narasta. Wybierz, aby zmienić długość.</string>
-    <string name="tv_blurb_default">Ustawienia odtwarzania, dźwięku i wyświetlania Laya na tym telewizorze.</string>
+    <string name="tv_blurb_default">Ustawienia odtwarzania, dźwięku i wyświetlania GripS na tym telewizorze.</string>
     <string name="tv_blurb_equalizer">Kształtuj dźwięk za pomocą presetów lub siedmiu własnych pasm.</string>
     <string name="tv_blurb_interface_size">Powiększa lub zmniejsza wszystko. Wybierz, aby przełączać rozmiary.</string>
     <string name="tv_blurb_lyrics_sources">Wybierz, które bazy tekstów przeszukiwać i w jakiej kolejności.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Pokazuje kodek, przepływność i częstotliwość próbkowania odtwarzanego utworu.</string>
     <string name="tv_blurb_synced_lyrics">Teksty, które podążają za utworem, wers po wersie.</string>
     <string name="tv_blurb_system_font">Wyświetla tekst czcionką telewizora zamiast SF Pro.</string>
-    <string name="tv_blurb_update">Pobierz i zainstaluj nową wersję Laya na telewizor.</string>
+    <string name="tv_blurb_update">Pobierz i zainstaluj nową wersję GripS na telewizor.</string>
     <string name="tv_blurb_usb_dac">Wysyła dźwięk bez zmian prosto do podłączonego USB DAC, jeśli jest.</string>
     <string name="tv_bring_library">Przenieś swoją bibliotekę, playlisty i rekomendacje. Możesz to zrobić też później w Ustawieniach.</string>
     <string name="tv_browse_music">Przeglądaj muzykę</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Rozmiar interfejsu</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Najnowsze wydanie</string>
-    <string name="tv_laya_will_use">Laya użyje biblioteki i rekomendacji użytkownika %1$s.</string>
+    <string name="tv_laya_will_use">GripS użyje biblioteki i rekomendacji użytkownika %1$s.</string>
     <string name="tv_liked_songs">Polubione utwory</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Lubię</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Szerokość</string>
     <string name="tv_romanize_lyrics">Romanizuj tekst</string>
     <string name="tv_scan_or_open">Zeskanuj kod lub otwórz %1$s.</string>
-    <string name="tv_scrobbling_message">Połącz je w aplikacji Laya na telefonie; telewizor używa tych samych kont.</string>
+    <string name="tv_scrobbling_message">Połącz je w aplikacji GripS na telefonie; telewizor używa tych samych kont.</string>
     <string name="tv_search_laya_message">Znajdź utwory, albumy, wykonawców i playlisty.</string>
-    <string name="tv_search_laya_title">Szukaj w Laya</string>
+    <string name="tv_search_laya_title">Szukaj w GripS</string>
     <string name="tv_search_placeholder">Wykonawcy, utwory, albumy i więcej</string>
     <string name="tv_seconds_short">%1$d s</string>
     <string name="tv_select_row_hint">Wybierz wiersz, aby go włączyć lub wyłączyć.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">Aplikacja TV</string>
     <string name="tv_unlove">Cofnij polubienie</string>
     <string name="tv_up_next">Następne</string>
-    <string name="tv_update_available_title">Dostępna jest Laya %1$s</string>
+    <string name="tv_update_available_title">Dostępna jest GripS %1$s</string>
     <string name="tv_update_available_value">Dostępna wersja %1$s</string>
     <string name="tv_update_downloaded">Pobrano. Wybierz Zainstaluj teraz, aby zaktualizować.</string>
     <string name="tv_update_scan">Zeskanuj kod telefonem, aby pobrać tę aktualizację z GitHub.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Jakość wideo</string>
     <string name="tv_video_quality_title">Jakość wideo</string>
     <string name="tv_welcome_message">Twoja muzyka, stworzona na duży ekran.</string>
-    <string name="tv_welcome_title">Witaj w Laya</string>
+    <string name="tv_welcome_title">Witaj w GripS</string>
     <string name="tv_whos_watching">Kto ogląda?</string>
     <string name="tv_your_account">Twoje konto</string>
     <string name="tv_your_mixes">Twoje miksy</string>

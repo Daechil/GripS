@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Müziği Ana Sayfa ve Keşfet’te bulun. Kaydettiğiniz her şey Kitaplık’ta.</string>
     <string name="tv_all_set_title">Her Şey Hazır</string>
     <string name="tv_allow_access">Erişime İzin Ver</string>
-    <string name="tv_allow_access_message">Laya’nın bu TV’deki ve bağlı USB sürücülerdeki müziği okuması için izne ihtiyacı var.</string>
+    <string name="tv_allow_access_message">GripS’in bu TV’deki ve bağlı USB sürücülerdeki müziği okuması için izne ihtiyacı var.</string>
     <string name="tv_allow_access_title">Müziğe Erişime İzin Ver</string>
     <string name="tv_already_in">Zaten “%1$s” listesinde</string>
     <string name="tv_app_lock">Uygulama Kilidi (4 Haneli PIN)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Bu şarkı bitince benzer müzikler çalacak.</string>
     <string name="tv_best_part_button">En İyi Bölüm Düğmesi</string>
     <string name="tv_blurb_account">Kitaplığınız, çalma listeleriniz ve önerileriniz bu hesaptan gelir.</string>
-    <string name="tv_blurb_appearance">Laya sayfalarının arka planı.</string>
+    <string name="tv_blurb_appearance">GripS sayfalarının arka planı.</string>
     <string name="tv_blurb_artist_signatures">Apple Music’te başlık logosu yoksa sanatçı sayfasında el yazısı bir imza gösterir.</string>
     <string name="tv_blurb_automix">Bir şarkıyı, tempolarını eşleştirerek bir sonrakine karıştırır.</string>
     <string name="tv_blurb_autoplay">Sıra bittiğinde dinlediğinize benzer müzik çalmaya devam eder.</string>
     <string name="tv_blurb_best_part">Oynatıcıda, şarkının en çok tekrar dinlenen bölümüne atlayan bir düğme.</string>
     <string name="tv_blurb_crossfade">Her şarkı kısılırken sonraki yükselir. Süreyi değiştirmek için seçin.</string>
-    <string name="tv_blurb_default">Laya’nın bu TV’deki oynatma, ses ve ekran tercihleri.</string>
+    <string name="tv_blurb_default">GripS’in bu TV’deki oynatma, ses ve ekran tercihleri.</string>
     <string name="tv_blurb_equalizer">Sesi hazır ayarlarla veya yedi bandlık kendi ayarınızla şekillendirin.</string>
     <string name="tv_blurb_interface_size">Her şeyi büyütür veya küçültür. Boyutlar arasında geçmek için seçin.</string>
     <string name="tv_blurb_lyrics_sources">Hangi şarkı sözü veritabanlarına sorulacağını ve hangi sırayla olacağını seçin.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Çalan parçanın codec, bit hızı ve örnekleme hızını gösterir.</string>
     <string name="tv_blurb_synced_lyrics">Şarkıyı satır satır takip eden sözler.</string>
     <string name="tv_blurb_system_font">Metni SF Pro yerine TV’nizin yazı tipiyle gösterir.</string>
-    <string name="tv_blurb_update">Laya for TV’nin yeni sürümünü indirip yükleyin.</string>
+    <string name="tv_blurb_update">GripS for TV’nin yeni sürümünü indirip yükleyin.</string>
     <string name="tv_blurb_usb_dac">Bağlıysa sesi değiştirmeden doğrudan bağlı USB DAC’e gönderir.</string>
     <string name="tv_bring_library">Kitaplığınızı, çalma listelerinizi ve önerilerinizi getirin. Bunu daha sonra Ayarlar’dan da yapabilirsiniz.</string>
     <string name="tv_browse_music">Müziğe Göz At</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Arayüz Boyutu</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Son Çıkan</string>
-    <string name="tv_laya_will_use">Laya, %1$s kullanıcısının kitaplığını ve önerilerini kullanacak.</string>
+    <string name="tv_laya_will_use">GripS, %1$s kullanıcısının kitaplığını ve önerilerini kullanacak.</string>
     <string name="tv_liked_songs">Beğenilen Şarkılar</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Beğen</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Genişlik</string>
     <string name="tv_romanize_lyrics">Sözleri Latinceye çevir</string>
     <string name="tv_scan_or_open">Kodu tarayın veya %1$s adresini açın.</string>
-    <string name="tv_scrobbling_message">Bunları Laya telefon uygulamasında bağlayın; TV aynı hesapları kullanır.</string>
+    <string name="tv_scrobbling_message">Bunları GripS telefon uygulamasında bağlayın; TV aynı hesapları kullanır.</string>
     <string name="tv_search_laya_message">Şarkıları, albümleri, sanatçıları ve çalma listelerini bulun.</string>
-    <string name="tv_search_laya_title">Laya’da Ara</string>
+    <string name="tv_search_laya_title">GripS’te Ara</string>
     <string name="tv_search_placeholder">Sanatçılar, Şarkılar, Albümler ve Daha Fazlası</string>
     <string name="tv_seconds_short">%1$d sn</string>
     <string name="tv_select_row_hint">Açıp kapatmak için bir satır seçin.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">TV Uygulaması</string>
     <string name="tv_unlove">Beğenmekten Vazgeç</string>
     <string name="tv_up_next">Sıradaki</string>
-    <string name="tv_update_available_title">Laya %1$s Kullanıma Hazır</string>
+    <string name="tv_update_available_title">GripS %1$s Kullanıma Hazır</string>
     <string name="tv_update_available_value">%1$s Kullanılabilir</string>
     <string name="tv_update_downloaded">İndirildi. Güncellemek için Şimdi Yükle’yi seçin.</string>
     <string name="tv_update_scan">Bu güncellemeyi GitHub’dan almak için kodu telefonunuzla tarayın.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Video kalitesi</string>
     <string name="tv_video_quality_title">Video Kalitesi</string>
     <string name="tv_welcome_message">Müziğiniz, büyük ekran için yapıldı.</string>
-    <string name="tv_welcome_title">Laya’ya Hoş Geldiniz</string>
+    <string name="tv_welcome_title">GripS’e Hoş Geldiniz</string>
     <string name="tv_whos_watching">Kim izliyor?</string>
     <string name="tv_your_account">hesabınız</string>
     <string name="tv_your_mixes">Karışımlarınız</string>

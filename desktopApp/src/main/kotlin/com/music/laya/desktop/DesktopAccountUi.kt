@@ -353,12 +353,12 @@ internal fun DesktopSignInDialog(
             }
             Text(
                 if (webSignIn) {
-                    "Sign in with Google in a Laya window, then choose \"Use this profile\"."
+                    "Sign in with Google in a GripS window, then choose \"Use this profile\"."
                 } else {
                     DesktopStrings[
                         "d_google_signs_in_inside_a_browser",
                         "Google signs in inside a browser and hands back a session. Pick a browser " +
-                            "here that is already signed in and Laya will use its session.",
+                            "here that is already signed in and GripS will use its session.",
                     ]
                 },
                 style = MaterialTheme.typography.bodySmall,
@@ -434,7 +434,7 @@ internal fun DesktopSignInDialog(
                                         if (busy == WEB_SIGN_IN) {
                                             DesktopStrings["d_google_sign_in_finish", "Finish in the sign-in window, then choose “Use this profile”"]
                                         } else {
-                                            DesktopStrings["d_google_sign_in_opens", "Opens Google’s sign-in page in a Laya window"]
+                                            DesktopStrings["d_google_sign_in_opens", "Opens Google’s sign-in page in a GripS window"]
                                         },
                                         style = MaterialTheme.typography.bodySmall,
                                         color = DesktopSecondary,

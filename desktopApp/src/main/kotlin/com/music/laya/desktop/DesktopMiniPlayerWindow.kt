@@ -147,7 +147,7 @@ internal fun DesktopMiniPlayerWindow() {
     Window(
         onCloseRequest = DesktopMiniWindow::close,
         state = state,
-        title = "Laya",
+        title = "GripS",
         icon = painterResource(Res.drawable.logo),
         undecorated = true,
         transparent = true,
@@ -416,7 +416,7 @@ private fun MoreButton(compact: Boolean, playing: Boolean = false) {
                 },
             )
             DropdownMenuItem(
-                text = { Text(DesktopStrings["widget_open_laya", "Open Laya"]) },
+                text = { Text(DesktopStrings["widget_open_laya", "Open GripS"]) },
                 onClick = {
                     menu = false
                     DesktopMiniWindow.close()

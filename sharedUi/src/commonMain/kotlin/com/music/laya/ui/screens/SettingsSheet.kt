@@ -520,7 +520,7 @@ fun SettingsScreen(
                     title = exportDownloadsTitle,
                     checked = exportDownloads,
                     onCheckedChange = AppSettings::setExportDownloads,
-                    subtitle = "Music/Laya".takeIf { exportDownloads },
+                    subtitle = "Music/GripS".takeIf { exportDownloads },
                 )
             }
         }
@@ -1794,19 +1794,24 @@ fun SettingsScreen(
         if (searchQuery.isBlank()) {
         Text(
             text = buildAnnotatedString {
-                append("laya $version  ")
+                append("GripS $version  ")
                 val linkStyles = TextLinkStyles(
                     style = SpanStyle(
                         color = MaterialTheme.colorScheme.primary,
                         textDecoration = TextDecoration.Underline,
                     ),
                 )
-                withLink(LinkAnnotation.Url("https://github.com/impin2rex/Laya", linkStyles)) {
+                withLink(LinkAnnotation.Url("https://github.com/Daechil/GripS", linkStyles)) {
                     append("GitHub")
                 }
                 append("  ")
-                withLink(LinkAnnotation.Url("https://github.com/impin2rex", linkStyles)) {
+                withLink(LinkAnnotation.Url("https://github.com/Daechil", linkStyles)) {
                     append("Developer")
+                }
+                // GripS is a modified version of Laya (GPLv3); keep the credit to the original project.
+                append("  ")
+                withLink(LinkAnnotation.Url("https://github.com/impin2rex/Laya", linkStyles)) {
+                    append("Based on Laya")
                 }
                 append("\n~YouTube Music & Listen Together Backend")
             },

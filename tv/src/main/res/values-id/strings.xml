@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Temukan musik di Beranda dan Jelajahi. Semua yang Anda simpan ada di Perpustakaan.</string>
     <string name="tv_all_set_title">Semua Siap</string>
     <string name="tv_allow_access">Izinkan Akses</string>
-    <string name="tv_allow_access_message">Laya memerlukan izin untuk membaca musik di TV ini dan di drive USB yang terhubung.</string>
+    <string name="tv_allow_access_message">GripS memerlukan izin untuk membaca musik di TV ini dan di drive USB yang terhubung.</string>
     <string name="tv_allow_access_title">Izinkan Akses ke Musik</string>
     <string name="tv_already_in">Sudah ada di “%1$s”</string>
     <string name="tv_app_lock">Kunci Aplikasi (PIN 4 Digit)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Musik serupa akan diputar saat lagu ini berakhir.</string>
     <string name="tv_best_part_button">Tombol Bagian Terbaik</string>
     <string name="tv_blurb_account">Perpustakaan, playlist, dan rekomendasi Anda berasal dari akun ini.</string>
-    <string name="tv_blurb_appearance">Latar belakang di balik halaman Laya.</string>
+    <string name="tv_blurb_appearance">Latar belakang di balik halaman GripS.</string>
     <string name="tv_blurb_artist_signatures">Menampilkan tanda tangan tulisan tangan di halaman artis saat Apple Music tidak memiliki logo judul.</string>
     <string name="tv_blurb_automix">Memadukan satu lagu ke lagu berikutnya, disesuaikan dengan tempo keduanya.</string>
     <string name="tv_blurb_autoplay">Saat antrean berakhir, terus memutar musik yang mirip dengan yang Anda dengarkan.</string>
     <string name="tv_blurb_best_part">Tombol di pemutar yang melompat ke bagian lagu yang paling sering diputar ulang.</string>
     <string name="tv_blurb_crossfade">Memudarkan setiap lagu saat lagu berikutnya muncul. Pilih untuk mengubah durasi.</string>
-    <string name="tv_blurb_default">Preferensi pemutaran, suara, dan tampilan untuk Laya di TV ini.</string>
+    <string name="tv_blurb_default">Preferensi pemutaran, suara, dan tampilan untuk GripS di TV ini.</string>
     <string name="tv_blurb_equalizer">Bentuk suara dengan preset atau tujuh band buatan Anda sendiri.</string>
     <string name="tv_blurb_interface_size">Membuat semuanya lebih besar atau lebih kecil. Pilih untuk berganti ukuran.</string>
     <string name="tv_blurb_lyrics_sources">Pilih basis data lirik yang akan ditanyai, dan urutannya.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Menampilkan codec, bitrate, dan sample rate dari yang sedang diputar.</string>
     <string name="tv_blurb_synced_lyrics">Lirik yang mengikuti lagu, baris demi baris.</string>
     <string name="tv_blurb_system_font">Menampilkan teks dengan font TV Anda, bukan SF Pro.</string>
-    <string name="tv_blurb_update">Unduh dan pasang versi baru Laya untuk TV.</string>
+    <string name="tv_blurb_update">Unduh dan pasang versi baru GripS untuk TV.</string>
     <string name="tv_blurb_usb_dac">Mengirim audio langsung ke USB DAC yang terhubung tanpa diubah, jika ada.</string>
     <string name="tv_bring_library">Bawa perpustakaan, playlist, dan rekomendasi Anda. Anda juga bisa melakukannya nanti di Pengaturan.</string>
     <string name="tv_browse_music">Jelajahi Musik</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Ukuran Antarmuka</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Rilis Terbaru</string>
-    <string name="tv_laya_will_use">Laya akan menggunakan perpustakaan dan rekomendasi milik %1$s.</string>
+    <string name="tv_laya_will_use">GripS akan menggunakan perpustakaan dan rekomendasi milik %1$s.</string>
     <string name="tv_liked_songs">Lagu yang Disukai</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Suka</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Lebar</string>
     <string name="tv_romanize_lyrics">Romanisasi lirik</string>
     <string name="tv_scan_or_open">Pindai kode, atau buka %1$s.</string>
-    <string name="tv_scrobbling_message">Hubungkan ini di aplikasi Laya di ponsel; TV menggunakan akun yang sama.</string>
+    <string name="tv_scrobbling_message">Hubungkan ini di aplikasi GripS di ponsel; TV menggunakan akun yang sama.</string>
     <string name="tv_search_laya_message">Temukan lagu, album, artis, dan playlist.</string>
-    <string name="tv_search_laya_title">Cari di Laya</string>
+    <string name="tv_search_laya_title">Cari di GripS</string>
     <string name="tv_search_placeholder">Artis, Lagu, Album, dan Lainnya</string>
     <string name="tv_seconds_short">%1$d dtk</string>
     <string name="tv_select_row_hint">Pilih baris untuk mengaktifkan atau menonaktifkannya.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">Aplikasi TV</string>
     <string name="tv_unlove">Batal Suka</string>
     <string name="tv_up_next">Berikutnya</string>
-    <string name="tv_update_available_title">Laya %1$s Tersedia</string>
+    <string name="tv_update_available_title">GripS %1$s Tersedia</string>
     <string name="tv_update_available_value">%1$s Tersedia</string>
     <string name="tv_update_downloaded">Terunduh. Pilih Pasang Sekarang untuk memperbarui.</string>
     <string name="tv_update_scan">Pindai kode dengan ponsel Anda untuk mendapatkan pembaruan ini dari GitHub.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Kualitas video</string>
     <string name="tv_video_quality_title">Kualitas Video</string>
     <string name="tv_welcome_message">Musik Anda, dibuat untuk layar lebar.</string>
-    <string name="tv_welcome_title">Selamat Datang di Laya</string>
+    <string name="tv_welcome_title">Selamat Datang di GripS</string>
     <string name="tv_whos_watching">Siapa yang menonton?</string>
     <string name="tv_your_account">akun Anda</string>
     <string name="tv_your_mixes">Mix Anda</string>

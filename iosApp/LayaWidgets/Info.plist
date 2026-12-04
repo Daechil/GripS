@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Laya</string>
+	<string>GripS</string>
 	<key>CFBundleLocalizations</key>
 	<array>
 		<string>bn</string>

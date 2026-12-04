@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Trouvez de la musique dans Accueil et Explorer. Tout ce que vous enregistrez se trouve dans Bibliothèque.</string>
     <string name="tv_all_set_title">Tout est prêt</string>
     <string name="tv_allow_access">Autoriser l’accès</string>
-    <string name="tv_allow_access_message">Laya a besoin de l’autorisation de lire la musique de ce téléviseur et des clés USB connectées.</string>
+    <string name="tv_allow_access_message">GripS a besoin de l’autorisation de lire la musique de ce téléviseur et des clés USB connectées.</string>
     <string name="tv_allow_access_title">Autoriser l’accès à la musique</string>
     <string name="tv_already_in">Déjà dans « %1$s »</string>
     <string name="tv_app_lock">Verrouillage de l’app (code PIN à 4 chiffres)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Une musique similaire sera lue à la fin de ce titre.</string>
     <string name="tv_best_part_button">Bouton Meilleur passage</string>
     <string name="tv_blurb_account">Votre bibliothèque, vos playlists et vos recommandations proviennent de ce compte.</string>
-    <string name="tv_blurb_appearance">L’arrière-plan des pages de Laya.</string>
+    <string name="tv_blurb_appearance">L’arrière-plan des pages de GripS.</string>
     <string name="tv_blurb_artist_signatures">Affiche une signature manuscrite sur la page d’un artiste lorsqu’Apple Music n’a pas de logo de titre.</string>
     <string name="tv_blurb_automix">Enchaîne un titre avec le suivant en accord avec leur tempo.</string>
     <string name="tv_blurb_autoplay">Quand la file d’attente se termine, continue de lire une musique similaire à ce que vous écoutiez.</string>
     <string name="tv_blurb_best_part">Un bouton du lecteur qui passe au moment du titre que les gens réécoutent le plus.</string>
     <string name="tv_blurb_crossfade">Fait disparaître chaque titre en fondu pendant que le suivant apparaît. Sélectionnez pour modifier la durée.</string>
-    <string name="tv_blurb_default">Préférences de lecture, de son et d’affichage de Laya sur ce téléviseur.</string>
+    <string name="tv_blurb_default">Préférences de lecture, de son et d’affichage de GripS sur ce téléviseur.</string>
     <string name="tv_blurb_equalizer">Façonnez le son avec des préréglages ou sept bandes personnalisées.</string>
     <string name="tv_blurb_interface_size">Agrandit ou réduit tout. Sélectionnez pour parcourir les tailles.</string>
     <string name="tv_blurb_lyrics_sources">Choisissez les bases de paroles à interroger, et dans quel ordre.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Affiche le codec, le débit et la fréquence d’échantillonnage du titre en cours.</string>
     <string name="tv_blurb_synced_lyrics">Des paroles qui suivent le titre, ligne par ligne.</string>
     <string name="tv_blurb_system_font">Affiche le texte avec la police de votre téléviseur au lieu de SF Pro.</string>
-    <string name="tv_blurb_update">Télécharger et installer la nouvelle version de Laya pour TV.</string>
+    <string name="tv_blurb_update">Télécharger et installer la nouvelle version de GripS pour TV.</string>
     <string name="tv_blurb_usb_dac">Envoie l’audio tel quel directement à un USB DAC connecté.</string>
     <string name="tv_bring_library">Importez votre bibliothèque, vos playlists et vos recommandations. Vous pourrez aussi le faire plus tard dans les Paramètres.</string>
     <string name="tv_browse_music">Parcourir la musique</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Taille de l’interface</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Dernière sortie</string>
-    <string name="tv_laya_will_use">Laya utilisera la bibliothèque et les recommandations de %1$s.</string>
+    <string name="tv_laya_will_use">GripS utilisera la bibliothèque et les recommandations de %1$s.</string>
     <string name="tv_liked_songs">Titres aimés</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Adorer</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Largeur</string>
     <string name="tv_romanize_lyrics">Romaniser les paroles</string>
     <string name="tv_scan_or_open">Scannez le code ou ouvrez %1$s.</string>
-    <string name="tv_scrobbling_message">Connectez-les dans l’app Laya sur téléphone ; le téléviseur utilise les mêmes comptes.</string>
+    <string name="tv_scrobbling_message">Connectez-les dans l’app GripS sur téléphone ; le téléviseur utilise les mêmes comptes.</string>
     <string name="tv_search_laya_message">Trouvez des titres, des albums, des artistes et des playlists.</string>
-    <string name="tv_search_laya_title">Rechercher dans Laya</string>
+    <string name="tv_search_laya_title">Rechercher dans GripS</string>
     <string name="tv_search_placeholder">Artistes, titres, albums et plus</string>
     <string name="tv_seconds_short">%1$d s</string>
     <string name="tv_select_row_hint">Sélectionnez une ligne pour l’activer ou la désactiver.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">App TV</string>
     <string name="tv_unlove">Ne plus adorer</string>
     <string name="tv_up_next">À suivre</string>
-    <string name="tv_update_available_title">Laya %1$s est disponible</string>
+    <string name="tv_update_available_title">GripS %1$s est disponible</string>
     <string name="tv_update_available_value">%1$s disponible</string>
     <string name="tv_update_downloaded">Téléchargée. Sélectionnez Installer maintenant pour mettre à jour.</string>
     <string name="tv_update_scan">Scannez le code avec votre téléphone pour obtenir cette mise à jour depuis GitHub.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Qualité vidéo</string>
     <string name="tv_video_quality_title">Qualité vidéo</string>
     <string name="tv_welcome_message">Votre musique, conçue pour le grand écran.</string>
-    <string name="tv_welcome_title">Bienvenue dans Laya</string>
+    <string name="tv_welcome_title">Bienvenue dans GripS</string>
     <string name="tv_whos_watching">Qui regarde ?</string>
     <string name="tv_your_account">votre compte</string>
     <string name="tv_your_mixes">Vos mix</string>

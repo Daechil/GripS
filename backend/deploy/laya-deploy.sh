@@ -4,7 +4,7 @@
 # repo -- which is why the branch is validated here rather than trusted.
 set -euo pipefail
 SRC=/opt/laya-src
-REPO=https://github.com/impin2rex/Laya.git
+REPO=https://github.com/Daechil/GripS.git
 
 # The branch to deploy comes from the SSH client, two ways:
 #   - as an argument, when the key may run commands and CI calls this directly;

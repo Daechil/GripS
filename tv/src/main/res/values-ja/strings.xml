@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">ホームと探索で音楽を見つけましょう。保存したものはすべてライブラリにあります。</string>
     <string name="tv_all_set_title">準備完了</string>
     <string name="tv_allow_access">アクセスを許可</string>
-    <string name="tv_allow_access_message">Layaがこのテレビや接続中のUSBドライブ内の音楽を読み取るには、許可が必要です。</string>
+    <string name="tv_allow_access_message">GripSがこのテレビや接続中のUSBドライブ内の音楽を読み取るには、許可が必要です。</string>
     <string name="tv_allow_access_title">音楽へのアクセスを許可</string>
     <string name="tv_already_in">すでに「%1$s」に入っています</string>
     <string name="tv_app_lock">アプリロック(4桁のPIN)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">この曲が終わると、似た音楽が再生されます。</string>
     <string name="tv_best_part_button">ベストパートボタン</string>
     <string name="tv_blurb_account">ライブラリ、プレイリスト、おすすめはこのアカウントから取得されます。</string>
-    <string name="tv_blurb_appearance">Layaの各ページの背景です。</string>
+    <string name="tv_blurb_appearance">GripSの各ページの背景です。</string>
     <string name="tv_blurb_artist_signatures">Apple Musicにタイトルロゴがない場合、アーティストのページに手書きのサインを表示します。</string>
     <string name="tv_blurb_automix">テンポを合わせて、曲を次の曲へつなぎます。</string>
     <string name="tv_blurb_autoplay">キューが終わったら、聴いていた音楽に似た曲を再生し続けます。</string>
     <string name="tv_blurb_best_part">多くの人がリピートする部分まで飛ばせるボタンをプレーヤーに表示します。</string>
     <string name="tv_blurb_crossfade">曲をフェードアウトしながら次の曲をフェードインします。選択して長さを変更できます。</string>
-    <string name="tv_blurb_default">このテレビでのLayaの再生、サウンド、表示に関する設定です。</string>
+    <string name="tv_blurb_default">このテレビでのGripSの再生、サウンド、表示に関する設定です。</string>
     <string name="tv_blurb_equalizer">プリセットや7バンドの自分好みの設定でサウンドを調整します。</string>
     <string name="tv_blurb_interface_size">すべての表示を大きくしたり小さくしたりします。選択すると順にサイズが切り替わります。</string>
     <string name="tv_blurb_lyrics_sources">問い合わせる歌詞データベースとその順番を選びます。</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">再生中の曲のコーデック、ビットレート、サンプルレートを表示します。</string>
     <string name="tv_blurb_synced_lyrics">曲に合わせて1行ずつ進む歌詞です。</string>
     <string name="tv_blurb_system_font">SF Proの代わりにテレビのフォントでテキストを表示します。</string>
-    <string name="tv_blurb_update">TV版Layaの新しいバージョンをダウンロードしてインストールします。</string>
+    <string name="tv_blurb_update">TV版GripSの新しいバージョンをダウンロードしてインストールします。</string>
     <string name="tv_blurb_usb_dac">USB DACが接続されている場合、音声を加工せずにそのまま送ります。</string>
     <string name="tv_bring_library">ライブラリ、プレイリスト、おすすめを取り込みます。あとから設定で行うこともできます。</string>
     <string name="tv_browse_music">音楽を見る</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">インターフェースのサイズ</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">最新リリース</string>
-    <string name="tv_laya_will_use">Layaは%1$sのライブラリとおすすめを使用します。</string>
+    <string name="tv_laya_will_use">GripSは%1$sのライブラリとおすすめを使用します。</string>
     <string name="tv_liked_songs">高評価した曲</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">お気に入り</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">ワイド</string>
     <string name="tv_romanize_lyrics">歌詞をローマ字化</string>
     <string name="tv_scan_or_open">コードをスキャンするか、%1$sを開いてください。</string>
-    <string name="tv_scrobbling_message">これらはLayaのスマートフォンアプリで接続してください。テレビでも同じアカウントが使われます。</string>
+    <string name="tv_scrobbling_message">これらはGripSのスマートフォンアプリで接続してください。テレビでも同じアカウントが使われます。</string>
     <string name="tv_search_laya_message">曲、アルバム、アーティスト、プレイリストを探せます。</string>
-    <string name="tv_search_laya_title">Layaを検索</string>
+    <string name="tv_search_laya_title">GripSを検索</string>
     <string name="tv_search_placeholder">アーティスト、曲、アルバムなど</string>
     <string name="tv_seconds_short">%1$d秒</string>
     <string name="tv_select_row_hint">行を選択してオン/オフを切り替えます。</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">TVアプリ</string>
     <string name="tv_unlove">お気に入りを解除</string>
     <string name="tv_up_next">次に再生</string>
-    <string name="tv_update_available_title">Laya %1$sが利用可能です</string>
+    <string name="tv_update_available_title">GripS %1$sが利用可能です</string>
     <string name="tv_update_available_value">%1$sが利用可能</string>
     <string name="tv_update_downloaded">ダウンロードが完了しました。今すぐインストールを選択して更新してください。</string>
     <string name="tv_update_scan">スマートフォンでコードをスキャンして、GitHubからこのアップデートを入手します。</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">動画の画質</string>
     <string name="tv_video_quality_title">動画の画質</string>
     <string name="tv_welcome_message">あなたの音楽を、大画面のために。</string>
-    <string name="tv_welcome_title">Layaへようこそ</string>
+    <string name="tv_welcome_title">GripSへようこそ</string>
     <string name="tv_whos_watching">誰が視聴していますか?</string>
     <string name="tv_your_account">あなたのアカウント</string>
     <string name="tv_your_mixes">あなたのミックス</string>

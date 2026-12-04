@@ -176,7 +176,7 @@ internal object DesktopRecognitionNotifier {
             }
         }
         shown = server.Notify(
-            "Laya", shown ?: UInt32(0), "audio-x-generic", title, body,
+            "GripS", shown ?: UInt32(0), "audio-x-generic", title, body,
             actions, emptyMap<String, Variant<*>>(), -1,
         )
     }

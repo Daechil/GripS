@@ -163,11 +163,11 @@ internal object DesktopLossless {
 
     private fun verifyPage(label: String, challenge: String, token: String): String {
         val target = kotlinx.serialization.json.JsonPrimitive(challenge).toString()
-        return """<!doctype html><html><head><meta charset="utf-8"><title>Verify $label · Laya</title>
+        return """<!doctype html><html><head><meta charset="utf-8"><title>Verify $label · GripS</title>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#eee;font:16px system-ui,sans-serif}
 main{text-align:center;max-width:420px;padding:24px}button{font:inherit;padding:12px 22px;border:0;border-radius:999px;background:#7ee08a;color:#000;cursor:pointer}
 p{color:#aaa}</style></head><body><main><h1>Verify $label</h1>
-<p id="s">A Cloudflare check opens in a small window. Complete it there and Laya finishes by itself.</p>
+<p id="s">A Cloudflare check opens in a small window. Complete it there and GripS finishes by itself.</p>
 <button id="b">Open the check</button></main><script>
 var s=document.getElementById('s'),b=document.getElementById('b'),done=false;
 function openCheck(){ if(!window.open($target,'zarz','width=520,height=760')){ s.textContent='Your browser blocked the window. Press the button to open it.'; } }
@@ -176,7 +176,7 @@ window.addEventListener('message',function(e){
   if(done||e.origin!=='https://api.zarz.moe'||!e.data||e.data.type!=='zarz_grant')return;
   done=true; b.hidden=true;
   fetch('/grant?t=$token&grant='+encodeURIComponent(e.data.grant)).then(function(){
-    s.textContent='$label is verified. You can close this tab and return to Laya.';
+    s.textContent='$label is verified. You can close this tab and return to GripS.';
   });
 });
 </script></body></html>"""

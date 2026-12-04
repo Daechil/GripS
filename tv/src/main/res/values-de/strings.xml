@@ -11,7 +11,7 @@
     <string name="tv_all_set_message">Musik findest du unter „Start“ und „Entdecken“. Alles, was du sicherst, ist in der Bibliothek.</string>
     <string name="tv_all_set_title">Alles bereit</string>
     <string name="tv_allow_access">Zugriff erlauben</string>
-    <string name="tv_allow_access_message">Laya benötigt die Berechtigung, Musik auf diesem Fernseher und auf angeschlossenen USB-Laufwerken zu lesen.</string>
+    <string name="tv_allow_access_message">GripS benötigt die Berechtigung, Musik auf diesem Fernseher und auf angeschlossenen USB-Laufwerken zu lesen.</string>
     <string name="tv_allow_access_title">Zugriff auf Musik erlauben</string>
     <string name="tv_already_in">Bereits in „%1$s“</string>
     <string name="tv_app_lock">App-Sperre (4-stellige PIN)</string>
@@ -23,13 +23,13 @@
     <string name="tv_autoplay_on">Ähnliche Musik wird gespielt, wenn dieser Song endet.</string>
     <string name="tv_best_part_button">Button „Beste Stelle“</string>
     <string name="tv_blurb_account">Deine Bibliothek, Playlists und Empfehlungen stammen von diesem Konto.</string>
-    <string name="tv_blurb_appearance">Der Hintergrund hinter den Seiten von Laya.</string>
+    <string name="tv_blurb_appearance">Der Hintergrund hinter den Seiten von GripS.</string>
     <string name="tv_blurb_artist_signatures">Zeigt eine handgeschriebene Signatur auf der Künstlerseite, wenn Apple Music kein Titellogo hat.</string>
     <string name="tv_blurb_automix">Blendet einen Song passend zum Tempo in den nächsten über.</string>
     <string name="tv_blurb_autoplay">Wenn die Warteschlange endet, wird weiter Musik gespielt, die dem Gehörten ähnelt.</string>
     <string name="tv_blurb_best_part">Ein Button im Player, der zu der Stelle des Songs springt, die am häufigsten wiederholt wird.</string>
     <string name="tv_blurb_crossfade">Blendet jeden Song aus, während der nächste eingeblendet wird. Auswählen, um die Dauer zu ändern.</string>
-    <string name="tv_blurb_default">Wiedergabe-, Sound- und Anzeigeeinstellungen für Laya auf diesem Fernseher.</string>
+    <string name="tv_blurb_default">Wiedergabe-, Sound- und Anzeigeeinstellungen für GripS auf diesem Fernseher.</string>
     <string name="tv_blurb_equalizer">Forme den Klang mit Presets oder sieben eigenen Bändern.</string>
     <string name="tv_blurb_interface_size">Macht alles größer oder kleiner. Auswählen, um die Größen durchzuschalten.</string>
     <string name="tv_blurb_lyrics_sources">Lege fest, welche Songtext-Datenbanken abgefragt werden und in welcher Reihenfolge.</string>
@@ -48,7 +48,7 @@
     <string name="tv_blurb_stats">Zeigt Codec, Bitrate und Abtastrate des aktuellen Titels.</string>
     <string name="tv_blurb_synced_lyrics">Songtexte, die dem Song Zeile für Zeile folgen.</string>
     <string name="tv_blurb_system_font">Zeigt Text in der Schriftart deines Fernsehers statt in SF Pro.</string>
-    <string name="tv_blurb_update">Die neue Version von Laya für TV herunterladen und installieren.</string>
+    <string name="tv_blurb_update">Die neue Version von GripS für TV herunterladen und installieren.</string>
     <string name="tv_blurb_usb_dac">Sendet Audio unverändert direkt an einen angeschlossenen USB DAC.</string>
     <string name="tv_bring_library">Bringe deine Bibliothek, Playlists und Empfehlungen mit. Das geht auch später in den Einstellungen.</string>
     <string name="tv_browse_music">Musik durchsuchen</string>
@@ -94,7 +94,7 @@
     <string name="tv_interface_size">Oberflächengröße</string>
     <string name="tv_lastfm">Last.fm</string>
     <string name="tv_latest_release">Neueste Veröffentlichung</string>
-    <string name="tv_laya_will_use">Laya verwendet die Bibliothek und Empfehlungen von %1$s.</string>
+    <string name="tv_laya_will_use">GripS verwendet die Bibliothek und Empfehlungen von %1$s.</string>
     <string name="tv_liked_songs">Gefällt mir</string>
     <string name="tv_listenbrainz">ListenBrainz</string>
     <string name="tv_love">Lieben</string>
@@ -188,9 +188,9 @@
     <string name="tv_reverb_width">Breite</string>
     <string name="tv_romanize_lyrics">Songtext romanisieren</string>
     <string name="tv_scan_or_open">Scanne den Code oder öffne %1$s.</string>
-    <string name="tv_scrobbling_message">Verbinde diese in der Laya-Handy-App; der Fernseher verwendet dieselben Konten.</string>
+    <string name="tv_scrobbling_message">Verbinde diese in der GripS-Handy-App; der Fernseher verwendet dieselben Konten.</string>
     <string name="tv_search_laya_message">Finde Songs, Alben, Künstler und Playlists.</string>
-    <string name="tv_search_laya_title">Laya durchsuchen</string>
+    <string name="tv_search_laya_title">GripS durchsuchen</string>
     <string name="tv_search_placeholder">Künstler, Songs, Alben und mehr</string>
     <string name="tv_seconds_short">%1$d s</string>
     <string name="tv_select_row_hint">Zeile auswählen, um sie ein- oder auszuschalten.</string>
@@ -250,7 +250,7 @@
     <string name="tv_tv_app">TV-App</string>
     <string name="tv_unlove">Nicht mehr lieben</string>
     <string name="tv_up_next">Als Nächstes</string>
-    <string name="tv_update_available_title">Laya %1$s ist verfügbar</string>
+    <string name="tv_update_available_title">GripS %1$s ist verfügbar</string>
     <string name="tv_update_available_value">%1$s verfügbar</string>
     <string name="tv_update_downloaded">Heruntergeladen. Wähle „Jetzt installieren“, um zu aktualisieren.</string>
     <string name="tv_update_scan">Scanne den Code mit deinem Handy, um dieses Update von GitHub zu laden.</string>
@@ -259,7 +259,7 @@
     <string name="tv_video_quality">Videoqualität</string>
     <string name="tv_video_quality_title">Videoqualität</string>
     <string name="tv_welcome_message">Deine Musik, gemacht für den großen Bildschirm.</string>
-    <string name="tv_welcome_title">Willkommen bei Laya</string>
+    <string name="tv_welcome_title">Willkommen bei GripS</string>
     <string name="tv_whos_watching">Wer schaut zu?</string>
     <string name="tv_your_account">dein Konto</string>
     <string name="tv_your_mixes">Deine Mixe</string>

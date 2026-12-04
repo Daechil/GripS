@@ -32,7 +32,7 @@ struct LayaWidgetSnapshot: Codable, Equatable {
 /// The App Group container both targets share. Sideloaders that re-sign with a free account rename the group and
 /// record the new name in Info.plist (ALTAppGroups), so that is asked first.
 enum LayaWidgetStore {
-    static let defaultGroup = "group.com.music.laya"
+    static let defaultGroup = "group.com.daechil.grips"
     static let kinds = ["LayaNowPlaying", "LayaNowPlayingPill", "LayaNowPlayingLibrary"]
 
     static var directory: URL? {
@@ -86,7 +86,7 @@ enum LayaWidgetCommands {
 /// app's process, where the player is, rather than in the extension.
 @available(iOS 17.0, *)
 struct LayaWidgetIntent: AudioPlaybackIntent {
-    static var title: LocalizedStringResource = "Laya playback"
+    static var title: LocalizedStringResource = "GripS playback"
     static var isDiscoverable = false
 
     /// iOS 26 deprecated ForegroundContinuableIntent and ignores its throw from a widget button, leaving the
@@ -128,7 +128,7 @@ extension LayaWidgetIntent: ForegroundContinuableIntent {}
 /// rather than listening behind the lock screen.
 struct LayaRecognizeIntent: AppIntent {
     static var title: LocalizedStringResource = "Recognize Music"
-    static var description = IntentDescription("Identify the song playing around you with Laya.")
+    static var description = IntentDescription("Identify the song playing around you with GripS.")
     static var openAppWhenRun = true
 
     func perform() async throws -> some IntentResult {

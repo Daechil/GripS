@@ -44,7 +44,7 @@ object ListenBrainzManager {
                             // optional — so only send it when it is actually known.
                             if (durationMs > 0) put("duration_ms", durationMs)
                             put("position_ms", positionMs)
-                            put("submission_client", "Laya")
+                            put("submission_client", "GripS")
                         }
                     }
                 }
@@ -78,7 +78,7 @@ object ListenBrainzManager {
                             if (durationMs > 0) put("duration_ms", durationMs)
                             put("start_ms", startMs)
                             put("end_ms", endMs)
-                            put("submission_client", "Laya")
+                            put("submission_client", "GripS")
                         }
                     }
                 }
