@@ -8,7 +8,6 @@ before the samples reach the system, and works the same on every platform.
 | Platform | Settings | Quick toggle |
 |---|---|---|
 | Android phone and tablet | Settings › Playback › **Reverb**. Turn it on and the controls show underneath. | Player › audio-output capsule › **Reverb** |
-| Android TV | Settings › Sound › **Reverb** | The **waves** button on the Now Playing transport |
 | Desktop (macOS, Linux, Windows) | Settings › Playback › **Reverb** | Player › audio-output capsule › **Reverb** |
 
 The quick toggle and the settings switch are the same setting, so they can't
@@ -41,11 +40,10 @@ Hall at 35% and full width.
 The DSP is one class, `shared/.../playback/ReverbProcessor.kt`, and both
 engines use it:
 
-- **Android and Android TV**: one instance per ExoPlayer, run as a stage of the
+- **Android**: one instance per ExoPlayer, run as a stage of the
   Float32 `DspChain` inside `PrecisionAudioSink`. The order is spatial →
   equaliser → **reverb** → transition filter → loudness, so the loudness
-  limiter sees the extra energy the tail adds. TV builds from the phone's
-  sources, so it uses the same engine.
+  limiter sees the extra energy the tail adds.
 - **Desktop**: one instance on the engine's final output, after the crossfade
   blend and the speed stretch. The tail carries across track transitions, and a
   crossfade doesn't run a second reverb.

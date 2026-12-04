@@ -1,4 +1,0 @@
-"NSMicrophoneUsageDescription" = "GripS ascolta tramite il microfono quando cerchi con la voce o riconosci un brano che suona nelle vicinanze.";
-"NSSpeechRecognitionUsageDescription" = "GripS trasforma ciò che dici in una ricerca di brani, artisti, album e playlist.";
-"NSPhotoLibraryAddUsageDescription" = "GripS salva le tue schede Replay e dei testi nella libreria foto quando tocchi Salva.";
-"NSLocalNetworkUsageDescription" = "GripS trova Chromecast e altoparlanti Google Cast sul tuo Wi-Fi per farti riprodurre musica su di essi.";

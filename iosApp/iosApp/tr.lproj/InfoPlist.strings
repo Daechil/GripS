@@ -1,4 +1,0 @@
-"NSMicrophoneUsageDescription" = "Sesle arama yaptığında veya yakında çalan bir şarkıyı tanıdığında GripS mikrofon üzerinden dinler.";
-"NSSpeechRecognitionUsageDescription" = "GripS söylediklerini şarkı, sanatçı, albüm ve çalma listesi aramasına dönüştürür.";
-"NSPhotoLibraryAddUsageDescription" = "Kaydet’e dokunduğunda GripS, Replay ve şarkı sözü kartlarını fotoğraf kitaplığına kaydeder.";
-"NSLocalNetworkUsageDescription" = "GripS, müzik çalabilmen için Wi-Fi ağındaki Chromecast ve Google Cast hoparlörlerini bulur.";
