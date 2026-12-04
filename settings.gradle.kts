@@ -15,7 +15,9 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "GripS"
+// Internal build name only (the app is called GripS). Compose resources derive the desktop
+// app's generated package from it (laya.desktopapp.generated.resources), so it stays "Laya".
+rootProject.name = "Laya"
 include(":shared")
 include(":sharedUi")
 include(":desktopUi")
